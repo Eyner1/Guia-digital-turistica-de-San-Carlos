@@ -398,23 +398,6 @@ Velocidad planificada promedio = Total de Story Points / Cantidad de Sprints
 | Total de Story Points | 145 |
 | Velocidad planificada promedio | 29 puntos por Sprint |
 
-## Estimación de costos del proyecto
-
-La estimación de costos contempla los recursos humanos, tecnológicos y materiales necesarios para desarrollar la propuesta académica durante las 10 semanas. Se utilizarán recursos existentes y herramientas gratuitas, por lo que no se consideran gastos adicionales.
-
-### Recursos necesarios
-
-| Recurso | Descripción | Costo estimado |
-|---|---|---:|
-| Recursos humanos | Participación de los tres integrantes del equipo: Eyner, Alondra y Osvaldo. | ₡0 |
-| Herramientas tecnológicas | Uso de GitHub, Trello, Visual Studio Code y herramientas digitales gratuitas. | ₡0 |
-| Recursos materiales | Computadoras, conexión a Internet y materiales digitales disponibles. | ₡0 |
-
-### Costo total del proyecto
-
-El costo estimado del proyecto es de **₡0 en gastos adicionales**, debido a que el equipo utilizará herramientas gratuitas, equipos propios y recursos disponibles.
-
-
 ## Sprints
 
 ### Sprint 1: Diagnóstico e Identificación de Requerimientos
@@ -524,7 +507,70 @@ El costo estimado del proyecto es de **₡0 en gastos adicionales**, debido a qu
 | 18/11/2026 | Alondra Rodríguez Méndez | Corrección de velocidades, costos y plan de comunicación del proyecto. |
 | 19/11/2026 | Alondra Rodríguez Méndez | Integración de la matriz de riesgos mediante Pull Request #6. |
 | 22/11/2026 | Eyner López Alemán | Integración de las correcciones de documentación mediante Pull Request #5. |
+| 29/11/2026 | Eyner López Alemán | Incorporación de la estimación de costos antes de Gestión de Riesgos, con una tarifa de USD 25 por hora, desglose por integrante y Sprint y un total estimado de USD 30.000 para diez semanas. |
 
+
+## Estimación de costos del proyecto
+
+La valoración académica estimada del trabajo del equipo es de **USD 30.000** para las diez semanas del proyecto. Se calcula con una tarifa de USD 25 por hora y una dedicación supuesta de 40 horas semanales por integrante. Los gastos adicionales previstos de herramientas y materiales son USD 0 al utilizar recursos disponibles.
+
+### Supuestos de la estimación
+
+- **Tarifa por integrante:** USD 25 por hora.
+- **Dedicación presupuestada por integrante:** 40 horas por semana.
+- **Equipo:** Eyner, Alondra y Osvaldo.
+- **Duración del proyecto:** diez semanas, distribuidas en cinco Sprints de dos semanas.
+- **Recursos disponibles:** computadoras, conexión a Internet y herramientas gratuitas, sin compras adicionales previstas.
+
+La dedicación se utiliza como supuesto académico de cálculo. Las horas efectivamente trabajadas y los pagos realizados se registrarían durante la ejecución.
+
+### Cálculo por integrante para cuatro semanas
+
+**(USD 25 por hora × 40 horas por semana) × 4 semanas = USD 4.000 por persona.**
+
+Las cuatro semanas son el período de referencia de esta fórmula. El costo semanal por integrante es de **USD 1.000** y el total del proyecto se calcula con su duración de diez semanas.
+
+### Desglose por integrante
+
+Cada integrante tiene una dedicación presupuestada de 80 horas por Sprint y 400 horas durante el proyecto. El costo por persona es de USD 2.000 por Sprint y USD 10.000 para las diez semanas.
+
+| Integrante | Rol principal | Horas estimadas del proyecto | Costo estimado (USD) |
+|---|---|---:|---:|
+| Eyner | Product Owner | 400 | 10.000 |
+| Alondra | Scrum Master | 400 | 10.000 |
+| Osvaldo | Developer | 400 | 10.000 |
+| **Total del equipo** | | **1.200** | **30.000** |
+
+### Desglose por Sprint
+
+**Costo del equipo por Sprint = USD 25 por hora × 40 horas por semana × 2 semanas × 3 integrantes = USD 6.000.**
+
+| Sprint | Duración en semanas | Horas estimadas del equipo | Costo estimado (USD) |
+|---|---:|---:|---:|
+| Sprint 1 | 2 | 240 | 6.000 |
+| Sprint 2 | 2 | 240 | 6.000 |
+| Sprint 3 | 2 | 240 | 6.000 |
+| Sprint 4 | 2 | 240 | 6.000 |
+| Sprint 5 | 2 | 240 | 6.000 |
+| **Total del proyecto** | **10** | **1.200** | **30.000** |
+
+Los puntos de historia se mantienen como medida de tamaño relativo del trabajo. Las horas presupuestadas se calculan a partir de la dedicación semanal.
+
+### Herramientas y materiales
+
+| Recurso | Descripción | Gastos adicionales previstos (USD) |
+|---|---|---:|
+| Herramientas tecnológicas | GitHub, Trello, Visual Studio Code y herramientas digitales gratuitas. | 0 |
+| Recursos materiales | Computadoras propias, conexión a Internet y materiales digitales disponibles. | 0 |
+| **Total** | **Uso de recursos disponibles, sin compras adicionales previstas.** | **0** |
+
+### Costo total del proyecto
+
+**Costo del release = costo del equipo por Sprint × cantidad de Sprints + gastos adicionales previstos.**
+
+**USD 6.000 × 5 + USD 0 = USD 30.000.**
+
+El total corresponde a la valoración de **1.200 horas de trabajo planificadas**. Las herramientas y los materiales se contemplan con USD 0 de gasto adicional para este ejercicio, sin asignarles depreciación ni consumo proporcional.
 
 ## Gestión de Riesgos
 
