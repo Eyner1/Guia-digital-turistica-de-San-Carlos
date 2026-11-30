@@ -303,7 +303,7 @@ El proyecto tendrá un ciclo de vida organizado en cinco etapas principales:
 
 Estas etapas se desarrollarán de forma organizada durante las 10 semanas. Algunas actividades podrán revisarse nuevamente si se identifican cambios o necesidades.
 
-# Backlog 
+## Product Backlog
 
 | ID | Nombre del PBI | Historia de usuario | Prioridad | Criterios de aceptación (BDD) | Subtareas y estimación Fibonacci | Puntos |
 |---|---|---|---|---|---|---:|
@@ -403,6 +403,72 @@ Los puntos permiten comparar la dificultad y el esfuerzo de las actividades, sin
 
 La estimación se realiza considerando la complejidad, el esfuerzo y la cantidad de trabajo necesaria para completar cada elemento.
 
+## Estimación y dependencias
+
+### Referencia y escala
+
+Se propone una historia de referencia **REF-03, de tres puntos por calibrar**: organizar y verificar el paquete de evidencias de un Sprint, de forma que cada PBI tenga enlace, versión y responsable de revisión. La comparación se discutiría mediante planning poker. Es una referencia de estimación; no añade un PBI 21 ni puntos al total.
+
+Para futuras estimaciones se propone la escala 1, 2, 3, 5, 8 y 13. Los valores actuales de 6, 7, 10 y 11 provienen de sumas de subtareas documentadas. La propuesta conserva esos **145 puntos vigentes** y distinguiría esas sumas de las cartas utilizadas para comparar tamaño relativo. Una reestimación posterior se versionaría, conservando la base de los compromisos anteriores que pueda comprobarse.
+
+### Agrupación propuesta por épicas
+
+| Épica de organización | PBIs | Puntos actuales |
+| --- | --- | --- |
+| Diagnóstico y necesidades | PB-01 a PB-03 | 22 |
+| Estructura de información | PB-04 a PB-06 | 19 |
+| Diseño y modelo | PB-07 a PB-10 | 36 |
+| Consulta y presentación | PB-11 a PB-16 | 36 |
+| Gestión de datos, validación y cierre | PB-17 a PB-20 | 32 |
+| **Total** | **20 PBIs** | **145** |
+
+### Dependencias propuestas para revisar
+
+| PBI | Insumos o dependencias principales |
+| --- | --- |
+| PB-01 | Fuentes iniciales y selección de lugares |
+| PB-02 | Objetivo, instrumento y diagnóstico inicial de PB-01 |
+| PB-03 | Lista de lugares de PB-01 y contactos identificados |
+| PB-04 | Hallazgos de PB-01 a PB-03 |
+| PB-05 | Necesidades de PB-02 y categorías de PB-04 |
+| PB-06 | Necesidades y datos de PB-02/PB-03 |
+| PB-07 | Navegación de PB-05 y ficha de PB-06 |
+| PB-08 | Categorías de PB-04 y datos de PB-06 |
+| PB-09 | PB-04, PB-05 y lineamientos de PB-07 |
+| PB-10 | Categorías de PB-04 y modelo de PB-08 |
+| PB-11 | Estructura de datos de PB-08 y vista de PB-09 |
+| PB-12 | Campos de PB-06 y diseño de PB-07 |
+| PB-13 | Datos y formato de PB-06 |
+| PB-14 | Datos de ubicación de PB-03/PB-06 |
+| PB-15 | Contactos de PB-03 y estructura de PB-06 |
+| PB-16 | Servicios de PB-06 y lineamientos de PB-07 |
+| PB-17 | Ficha de PB-06 y modelo de PB-08 |
+| PB-18 | Ubicación/contactos de PB-14/PB-15 y mecanismo de PB-17 |
+| PB-19 | Diagnóstico, consultas y registro de riesgos |
+| PB-20 | Entregables revisados, decisiones y pendientes de todos los PBIs |
+
+Estas relaciones permiten trabajo en paralelo con insumos provisionales identificados. El cierre requiere resolver las dependencias aplicables, no solo que el PBI anterior tenga una descripción.
+
+### Historias marcadas para dividir
+
+- **PB-07, 10 puntos:** separar recorridos móvil/escritorio y revisión de navegación.
+- **PB-08, 11 puntos:** separar entidades/relaciones y diccionario/restricciones.
+- **PB-20, 11 puntos:** separar recopilación de evidencias, integración y revisión final.
+
+Los ítems y puntos resultantes se acordarían con el equipo. Esta marca no sustituye automáticamente las estimaciones existentes.
+
+### Escenarios de sensibilidad del release
+
+A falta de velocidades medidas, se presentan escenarios **ilustrativos**, no un pronóstico de rendimiento. La cantidad se calcula redondeando hacia arriba 145 dividido entre la velocidad supuesta.
+
+| Velocidad supuesta por Sprint | Sprints calculados | Semanas | Valoración del equipo a USD 6.000 por Sprint |
+| --- | --- | --- | --- |
+| 24 | 7 | 14 | USD 42.000 |
+| 29 | 5 | 10 | USD 30.000 |
+| 36 | 5 | 10 | USD 30.000 |
+
+La base vigente sigue siendo cinco Sprints y USD 30.000. Si la evidencia posterior exige más ciclos, se evaluaría alcance o plazo mediante el control de cambios; no se amplía el presupuesto a partir de esta tabla de sensibilidad.
+
 ## Planificación de velocidad de los Sprints
 
 El proyecto tendrá una duración de 10 semanas, distribuidas en 5 Sprints de 2 semanas cada uno. El Product Backlog cuenta con un total de 145 Story Points, distribuidos de la siguiente manera:
@@ -439,6 +505,44 @@ Velocidad planificada promedio = Total de Story Points / Cantidad de Sprints
 | Total de Story Points | 145 |
 | Velocidad planificada promedio | 29 puntos por Sprint |
 
+## Cronograma de entregas
+
+**Condición de las fechas:** el README vigente no fija cierres exactos. El 07/10/2026 se recupera de un cronograma histórico; los demás días son una proyección para revisión, no fechas reales confirmadas ni una fecha oficial del curso.
+
+### Fecha de inicio recuperada y criterio de actualización
+
+El cronograma histórico contiene una distribución de tres historias y tres Sprints. La planificación actual toma de ese registro la referencia de inicio y utiliza los **veinte PBIs y 145 puntos** del Product Backlog vigente.
+
+El cierre calculado de las diez semanas es el **15/12/2026**. La fecha oficial de entrega y defensa del curso no aparece registrada y deberá consignarse cuando el docente la comunique. Las fechas siguientes son una reconstrucción de planificación para revisión, no una certificación de ejecución.
+
+### Calendario propuesto
+
+| Sprint | Inicio | Cierre y revisión propuesta | PBIs | Puntos | Hito o entrega prevista |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 07/10/2026 | 20/10/2026 | PB-01 a PB-03 | 22 | Matriz diagnóstica, necesidades priorizadas y registro de validaciones |
+| 2 | 21/10/2026 | 03/11/2026 | PB-04 a PB-06 | 19 | Categorías, navegación y ficha técnica |
+| 3 | 04/11/2026 | 17/11/2026 | PB-07 a PB-10 | 36 | Prototipo, modelo/diccionario de datos e inicio y filtrado |
+| 4 | 18/11/2026 | 01/12/2026 | PB-11 a PB-16 | 36 | Búsqueda, tarjetas, horarios, ubicación, contactos e iconografía |
+| 5 | 02/12/2026 | 15/12/2026 | PB-17 a PB-20 | 32 | Gestión de datos, auditoría, viabilidad y expediente consolidado |
+| **Total** | **07/10/2026** | **15/12/2026** | **20 PBIs** | **145** | **Diez semanas** |
+
+La Review precedería a la Retrospective en cada cierre. Las fechas anteriores sirven para ubicar hitos; no sustituyen actas ni aceptaciones reales.
+
+### Seguimiento del release
+
+| Momento del plan | Puntos acumulados previstos | Puntos pendientes según el plan |
+| --- | --- | --- |
+| Inicio | 0 | 145 |
+| Cierre de Sprint 1 | 22 | 123 |
+| Cierre de Sprint 2 | 41 | 104 |
+| Cierre de Sprint 3 | 77 | 68 |
+| Cierre de Sprint 4 | 113 | 32 |
+| Cierre de Sprint 5 | 145 | 0 |
+
+Esta es una referencia planificada. El burndown real se construiría con las historias aceptadas y los cambios de alcance registrados. No se asigna velocidad real ni porcentaje de avance sin evidencia.
+
+Cada Sprint conserva **240 horas presupuestadas del equipo y USD 6.000**, conforme al supuesto de 40 horas semanales por persona. El total permanece en **1.200 horas y USD 30.000**; los gastos adicionales previstos de herramientas y materiales son USD 0.
+
 ## Sprints
 
 ### Sprint 1: Diagnóstico e Identificación de Requerimientos
@@ -460,13 +564,13 @@ Velocidad planificada promedio = Total de Story Points / Cantidad de Sprints
 - Registro de comercios y atractivos consultados y validados.
 
 
-## Sprint 2: Organización y Estructuración de la Información Turística
+### Sprint 2: Organización y Estructuración de la Información Turística
 
 - **Duración:** 2 semanas.
 
 - **Sprint Goal:** Definir cómo se organizará la información de los lugares mediante categorías, una navegación sencilla y una ficha técnica uniforme.
 
-### Asignación de PBIs a integrantes
+#### Asignación de PBIs a integrantes
 
 | PBI | Nombre del PBI | Responsable | Rol | Prioridad | Puntos | Tareas |
 |---|---|---|---|---|---:|---|
@@ -475,18 +579,18 @@ Velocidad planificada promedio = Total de Story Points / Cantidad de Sprints
 | **PB-06** | Definir una ficha técnica para los lugares turísticos | Alondra | Scrum Master | Alta | 6 | Identificar los datos necesarios, establecer un formato uniforme y elaborar un ejemplo de ficha técnica. |
 
 
-### Entregables del Sprint 2
+#### Entregables del Sprint 2
 
 - Documento con las categorías turísticas definidas.
 - Esquema de la estructura y navegación de la futura guía web.
 - Formato de ficha técnica para presentar la información de los lugares turísticos.
 
-## Sprint 3: Propuesta de Interfaz y Estructura de Datos
+### Sprint 3: Propuesta de Interfaz y Estructura de Datos
 
 - **Duración:** 2 semanas.
 - **Sprint Goal:** Definir una propuesta visual de la futura guía turística y organizar la estructura de datos necesaria para presentar los lugares turísticos de San Carlos de manera clara y ordenada.
 
-### Asignación de PBIs a integrantes
+#### Asignación de PBIs a integrantes
 
 | PBI | Nombre del PBI | Responsable | Rol | Prioridad | Puntos | Tareas |
 |---|---|---|---|---|---|---|
@@ -495,7 +599,7 @@ Velocidad planificada promedio = Total de Story Points / Cantidad de Sprints
 | **PB-09** | Proponer la pantalla de inicio de la guía turística | Eyner | Product Owner | Media | 7 | Identificar los elementos principales de la pantalla de inicio, organizar el buscador y las categorías, y proponer una sección de lugares destacados. |
 | **PB-10** | Definir el filtrado de lugares por categorías turísticas | Equipo | Colaborativo | Alta | 8 | Definir las categorías seleccionables, establecer la relación entre categorías y lugares turísticos, y describir los resultados esperados del filtro. |
 
-### Entregables del Sprint 3
+#### Entregables del Sprint 3
 
 - Prototipo conceptual de las principales vistas de la guía para dispositivos móviles y computadoras.
 - Modelo conceptual de datos con las entidades principales, como Lugar, Categoría, Horario, Servicio y Contacto.
@@ -503,12 +607,12 @@ Velocidad planificada promedio = Total de Story Points / Cantidad de Sprints
 - Propuesta de diseño para la pantalla de inicio, incluyendo buscador, categorías y lugares destacados.
 - Descripción del funcionamiento esperado del filtro por categorías.
 
-## Sprint 4: Consulta y Presentación de la Información Turística
+### Sprint 4: Consulta y Presentación de la Información Turística
 
 - **Duración:** 2 semanas.
 - **Sprint Goal:** Definir cómo los visitantes podrán buscar lugares turísticos y consultar su información mediante tarjetas informativas y fichas que incluyan horarios, ubicación, canales de contacto, servicios y actividades disponibles.
 
-### Asignación de PBIs a integrantes
+#### Asignación de PBIs a integrantes
 
 | PBI | Nombre del PBI | Responsable | Rol | Prioridad | Puntos | Tareas |
 |---|---|---|---|---|---:|---|
@@ -519,7 +623,7 @@ Velocidad planificada promedio = Total de Story Points / Cantidad de Sprints
 | **PB-15** | Hub de redirección a canales de contacto oficiales | Alondra | Scrum Master | Media | 6 | 1. Identificar los canales oficiales de contacto de los lugares turísticos. **2 puntos**.<br>2. Definir los accesos que se mostrarán en la ficha, como WhatsApp, teléfono y redes sociales. **2 puntos**.<br>3. Describir cómo funcionarán las redirecciones hacia los canales externos. **2 puntos**.<br>4. *[Mitigación R6]* Verificar los canales de contacto registrados y contemplar una indicación de información pendiente de actualización cuando algún enlace o número no pueda confirmarse. |
 | **PB-16** | Bloque de servicios y actividades con iconografía | Eyner | Product Owner | Baja | 6 | 1. Identificar los servicios y actividades que se mostrarán en las fichas turísticas. **2 puntos**.<br>2. Definir los iconos que representarán los servicios, como wifi, parqueo y accesibilidad. **2 puntos**.<br>3. Proponer cómo se organizará esta información dentro de la ficha de cada lugar. **2 puntos**. |
 
-### Entregables del Sprint 4
+#### Entregables del Sprint 4
 
 - Documento con la definición del funcionamiento del buscador predictivo y los resultados de búsqueda.
 - Ejemplo de tarjetas informativas para presentar los lugares turísticos.
@@ -527,6 +631,34 @@ Velocidad planificada promedio = Total de Story Points / Cantidad de Sprints
 - Definición de la presentación de ubicaciones y enlaces externos a mapas.
 - Propuesta de los canales oficiales de contacto y sus respectivas redirecciones.
 - Catálogo de servicios y actividades con una propuesta de iconografía estandarizada.
+
+### Sprint 5: Consolidación y cierre de la propuesta
+
+**Período proyectado:** 02/12/2026 al 15/12/2026.
+
+**Sprint Goal:** consolidar una propuesta trazable de la guía turística, con procedimiento de actualización de datos, auditoría de información, análisis de viabilidad y expediente final revisado.
+
+#### PBIs tareas y entregables
+
+| PBI | Responsable propuesto | Puntos vigentes | Tareas conservadas y resultado previsto | Fecha objetivo propuesta |
+| --- | --- | --- | --- | --- |
+| PB-17 | Osvaldo | 8 | Identificar datos para registro (2), definir registro/edición (3) y reglas de validación (3). Entregar procedimiento, especificación y evidencia del comportamiento exigido según alcance acordado. | 07/12/2026 |
+| PB-18 | Alondra | 6 | Identificar contactos a comprobar (2), definir verificación (2) y registrar errores (2). Entregar listado de comprobaciones con fecha, resultado y pendientes. | 09/12/2026 |
+| PB-19 | Eyner | 7 | Identificar beneficios (2), analizar limitaciones/entorno (3) y registrar riesgos/respuestas (2). Entregar análisis de viabilidad y límites, relacionado con el expediente. | 10/12/2026 |
+| PB-20 | Scrum Team; Alondra coordinaría la integración | 11 | Recopilar resultados (3), integrar documento (5) y revisar/corregir (3). Entregar expediente consolidado, evidencias y guion de demostración. | 15/12/2026 |
+| **Total** | **Equipo** | **32** | **Distribución vigente pendiente de compromiso efectivo** |  |
+
+El procedimiento documental de PB-17 no acredita por sí solo la persistencia exigida por su BDD. La revisión descrita en «Alcance y demostración» determinará la evidencia necesaria y cualquier cambio de criterio que deba registrarse.
+
+#### Trabajo de mejora y capacidad
+
+Las tareas SB5-M01, SB5-M02 y SB5-M03 de la Retrospective se relacionarían con la revisión de evidencias, alcance y acuerdos de este Sprint. Las CR simuladas del registro de solicitudes de cambio también se evaluarían antes de confirmar capacidad. No se añaden puntos ni horas a los 32 puntos y 240 horas presupuestadas sin revisar el compromiso.
+
+PB-20 se marca **para división**, conforme a la guía para historias mayores de ocho puntos. El equipo acordaría los ítems resultantes y su estimación; mientras tanto se conserva el identificador y total vigentes para mantener trazabilidad.
+
+#### Preparación del cierre
+
+Osvaldo coordinaría la comprobación técnica, Alondra la consistencia documental y Eyner la revisión de valor y aceptación. La Review y Retrospective del cierre se proponen para el **15/12/2026**. El hito queda sujeto a evidencia y a la fecha académica que se confirme.
 
 ## Bitácora de cambios
 
@@ -550,6 +682,7 @@ Velocidad planificada promedio = Total de Story Points / Cantidad de Sprints
 | 22/11/2026 | Eyner López Alemán | Integración de las correcciones de documentación mediante Pull Request #5. |
 | 29/11/2026 | Eyner López Alemán | Incorporación de la estimación de costos antes de Gestión de Riesgos, con una tarifa de USD 25 por hora, desglose por integrante y Sprint y un total estimado de USD 30.000 para diez semanas. |
 | 29/11/2026 | Eyner López Alemán | Definición del alcance demostrable y de la matriz de responsabilidades, con decisiones académicas pendientes de confirmación. |
+| 29/11/2026 | Eyner López Alemán | Incorporación del cronograma propuesto, dependencias, épicas y planificación del Sprint 5, conservando 145 puntos y la valoración de USD 30.000. |
 
 
 ## Estimación de costos del proyecto
