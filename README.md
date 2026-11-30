@@ -253,6 +253,57 @@ R ejecuta, A responde por el resultado, C es consultado e I recibe información.
 
 La responsabilidad de producir cada entregable permanece en su PBI. Cuando Eyner también sea autor, otro integrante debe realizar la revisión cruzada antes de registrar su decisión de aceptación.
 
+## Control de cambios
+
+### Flujo propuesto de evaluación y decisión
+
+Cualquier integrante o interesado puede presentar una solicitud con su motivo, evidencia y resultado esperado. Alondra, como Scrum Master, coordinaría su registro. El equipo evaluaría conjuntamente alcance, calidad, riesgo, dependencias, esfuerzo y capacidad. Eyner, como Product Owner, decidiría la prioridad y aceptación del cambio después de esa evaluación; las estimaciones técnicas corresponderían al equipo.
+
+La decisión quedaría registrada con justificación, responsable, Sprint y condiciones de verificación. El Product Owner comunicaría la respuesta al solicitante y Alondra actualizaría el registro compartido. Los cambios aceptados se reflejarían en el backlog y los entregables afectados, mediante una revisión conjunta que preserve el Sprint Goal y la DoD.
+
+### CR 01 Fuente y última verificación en las fichas
+
+**ID:** CR-01. **Fecha:** 29/11/2026. **Solicitante simulado:** visitante representado por el equipo durante el ejercicio. **Responsable propuesto:** Alondra, con apoyo técnico de Osvaldo. **Sprint propuesto:** 5. **Trazabilidad:** PB-06, PB-13 y PB-18.
+
+**Descripción:** añadir a la plantilla de ficha turística los campos fuente consultada, fecha de última verificación y estado de confirmación. Cuando falte respuesta del negocio, la ficha distinguiría información pública de información confirmada directamente. Esta precisión desarrolla los controles de fuentes y verificación ya previstos en la DoD.
+
+**Impacto evaluado en la simulación:** alcance: ajustar plantilla, especificación y ejemplo de ficha; tiempo: **cuatro horas ilustrativas** de trabajo del equipo; costo: **4 h × USD 25/h = USD 100** de valoración laboral. Calidad: facilitar la revisión de vigencia y procedencia. Riesgo: reducir la confusión por datos desactualizados, aunque seguiría siendo necesario revisar las fuentes.
+
+**Decisión simulada justificada:** aceptar para el Sprint 5 porque mejora la confiabilidad sin incorporar reservas, pagos ni administración permanente de datos. La aceptación estaría condicionada a revisar capacidad y criterios con el equipo.
+
+**Comprobación propuesta:** mostrar una ficha con datos confirmados y otra con información pendiente, comprobar sus fuentes y fechas, y registrar revisión cruzada y decisión del Product Owner.
+
+### CR 02 Alternativa de ubicación cuando falla el mapa
+
+**ID:** CR-02. **Fecha:** 29/11/2026. **Solicitante simulado:** integrante técnico que representa una falla de mapas en el ejercicio. **Responsable propuesto:** Osvaldo. **Sprint propuesto:** 5. **Trazabilidad:** PB-14 y riesgo R4.
+
+**Descripción:** formalizar en la ficha y su demostración una alternativa con coordenadas, dirección escrita y enlace externo cuando el mapa integrado no esté disponible. La medida ya figura como contingencia de R4; la solicitud propone hacer verificable su presentación y activación, sin duplicarla como funcionalidad nueva.
+
+**Impacto evaluado en la simulación:** alcance: precisar estados y evidencia de la alternativa; tiempo: **seis horas ilustrativas**; costo: **6 h × USD 25/h = USD 150** de valoración laboral. Calidad: mantener accesible la información de llegada. Riesgo: disminuir la dependencia del mapa incrustado; la exactitud de las coordenadas y la disponibilidad del destino externo seguirían requiriendo revisión.
+
+**Decisión simulada justificada:** aceptar su formalización en Sprint 5 para validar una contingencia existente. El equipo comprobaría coordenadas y enlaces y representaría la falla conforme al alcance acordado; un ejemplo documental no acreditaría funcionamiento de software.
+
+### Capacidad y presupuesto de ambos escenarios
+
+La base permanece en **cinco Sprints de dos semanas, USD 6.000 por Sprint y USD 30.000 por diez semanas**. El Sprint 5 dispone de **240 horas presupuestadas del equipo**. Las diez horas ilustrativas de ambas solicitudes ocuparían parte de esa capacidad, dejando 230 para otras actividades.
+
+La propuesta consiste en reemplazar o posponer tareas de menor prioridad que el equipo identifique, conservando la DoD. La selección concreta quedaría pendiente antes del compromiso. Los USD 250 representarían una asignación dentro del presupuesto, sin sumarse automáticamente al total. Si requirieran horas o pagos adicionales, sería necesaria una nueva decisión presupuestaria. Estas horas no convierten puntos de historia ni constituyen una reestimación aprobada.
+
+## Acuerdos de trabajo
+
+Los diez acuerdos siguientes están **pendientes de consenso**. Los plazos de cuatro horas laborables y 24 horas son ejemplos para discutir dentro de una franja de disponibilidad compartida. La revisión propuesta es el **15/12/2026, durante la Retrospective del Sprint 5**, sujeta al calendario que acuerde el equipo.
+
+1. **Recepción de mensajes:** confirmamos los mensajes de coordinación dentro de cuatro horas laborables de nuestra franja acordada; comprobamos el cumplimiento mediante la respuesta registrada.
+2. **Respuesta a consultas:** respondemos las consultas internas dentro de 24 horas o indicamos un plazo alternativo y responsable; dejamos visible la respuesta o el compromiso de seguimiento.
+3. **Coordinación diaria:** compartimos avance, siguiente actividad y bloqueos en el canal acordado cada día de trabajo; quien no pueda participar registra su actualización antes de cerrar la jornada.
+4. **Trabajo visible:** mantenemos cada tarea con responsable y estado actualizado; antes de iniciar otra actividad revisamos el WIP acordado y ayudamos a terminar trabajo pendiente cuando corresponda.
+5. **Calidad y cierre:** movemos una tarjeta a Finalizado después de comprobar sus criterios y DoD, adjuntar evidencia y registrar revisión de otro integrante y aceptación del Product Owner.
+6. **Decisiones trazables:** registramos alternativas, criterio de elección, decisión, responsable y fecha en el expediente compartido; enlazamos las historias o documentos afectados para facilitar su seguimiento.
+7. **Cambios controlados:** registramos las solicitudes antes de alterar compromisos; el equipo evalúa impactos y el Product Owner comunica la decisión fundamentada con su Sprint y condiciones.
+8. **Desacuerdos respetuosos:** escuchamos a cada integrante y describimos hechos e intereses; cuando no logramos resolver una diferencia, Alondra facilita una conversación y registra el acuerdo o la consulta pendiente.
+9. **Consenso verificable:** utilizamos puño de cinco y proponemos cerrar cuando todos expresen apoyo de tres o más; con cero o uno revisamos objeciones y con dos continuamos la discusión. Registramos los votos únicamente al realizar la dinámica.
+10. **Integración compartida:** los tres integrantes revisamos los acuerdos antes del commit y dejamos constancia de nuestra participación; el commit y la revisión del 15/12/2026 quedan pendientes.
+
 ## Análisis del entorno
 
 Para analizar el entorno del proyecto se consideran los factores ambientales que pueden influir en la propuesta, así como los interesados que pueden afectar su definición y una posible implementación futura.
@@ -328,7 +379,6 @@ Estas etapas se desarrollarán de forma organizada durante las 10 semanas. Algun
 | **PB-19** | Análisis de beneficios, limitaciones, riesgos y factores ambientales | Como Product Owner (Eyner), quiero documentar el impacto en el entorno, las limitaciones tecnológicas y la justificación del proyecto, para respaldar la viabilidad de la solución. | Media | **Dado que** se analiza la viabilidad del proyecto dentro del contexto local de San Carlos, **cuando** se evalúan factores como conectividad y limitaciones de alcance, **entonces** se genera una matriz de beneficios y riesgos que delimita formalmente las exclusiones de la propuesta. | 1. Identificar los beneficios de la propuesta. **2 puntos**<br>2. Analizar las limitaciones y factores del entorno. **3 puntos**<br>3. Registrar los riesgos y posibles medidas para atenderlos. **2 puntos** | **7** |
 | **PB-20** | Consolidación y estructuración del documento final de la propuesta | Como Scrum Team, queremos integrar todos los artefactos, investigación, especificaciones funcionales y resultados de gestión, para presentar la propuesta académica final ante el profesor del curso. | Alta | **Dado que** se culminan los sprints de desarrollo y análisis del proyecto, **cuando** el Scrum Team integra los artefactos, métricas y especificaciones de la guía, **entonces** se produce el documento final de la propuesta académica cumpliendo a cabalidad con la rúbrica del curso. | 1. Recopilar los documentos y resultados de los Sprints. **3 puntos**<br>2. Integrar y organizar el contenido del documento final. **5 puntos**<br>3. Revisar y corregir el documento antes de su entrega. **3 puntos** | **11** |
 
-
 ## Criterios de aceptación generales
 
 Para considerar terminado cada elemento del Product Backlog, se debe cumplir con lo siguiente:
@@ -382,7 +432,6 @@ Durante las reuniones de seguimiento, cada integrante puede responder:
 3. ¿Tengo algún problema que pueda retrasar mi trabajo?
 
 ## Plan de comunicación
-
 
 Los siguientes plazos operativos son propuestas para acordar. La franja compartida de disponibilidad quedaría registrada con los Working Agreements; las 40 horas presupuestadas no prueban un horario real de atención.
 
@@ -460,7 +509,6 @@ El registro de cada revisión incluiría:
 - Ajuste requerido, responsable y fecha de seguimiento.
 
 Hasta disponer de esos registros, la condición de aceptación permanece **por verificar**. La velocidad real se calcularía con puntos de historias aceptadas; no se deduce de las estimaciones ni de la existencia de un commit documental.
-
 
 Si la información no puede confirmarse, deberá indicarse como pendiente y no presentarse como un dato verificado.
 
@@ -639,7 +687,6 @@ Cada Sprint conserva **240 horas presupuestadas del equipo y USD 6.000**, confor
 - Lista estructurada de datos requeridos por los visitantes.
 - Registro de comercios y atractivos consultados y validados.
 
-
 ### Sprint 2: Organización y Estructuración de la Información Turística
 
 - **Duración:** 2 semanas.
@@ -653,7 +700,6 @@ Cada Sprint conserva **240 horas presupuestadas del equipo y USD 6.000**, confor
 | **PB-04** | Definir las categorías turísticas | Eyner | Product Owner | Alta | 6 | 1. Revisar los tipos de lugares identificados, definir las categorías y establecer criterios de clasificación.<br>2. *[Aprovechamiento R7]* Remitir propuesta de taxonomía a la Cámara de Turismo o Municipalidad para validación externa. |
 | **PB-05** | Proponer la estructura y navegación de la futura guía | Osvaldo | Developer | Media | 7 | 1. Definir las secciones principales, organizar las categorías y elaborar un esquema de navegación.<br>2. *[Mitigación R5]* Estandarizar la documentación técnica en Markdown dentro del repositorio Git para transferir conocimiento y evitar dependencia exclusiva del Developer. |
 | **PB-06** | Definir una ficha técnica para los lugares turísticos | Alondra | Scrum Master | Alta | 6 | Identificar los datos necesarios, establecer un formato uniforme y elaborar un ejemplo de ficha técnica. |
-
 
 #### Entregables del Sprint 2
 
@@ -736,32 +782,148 @@ PB-20 se marca **para división**, conforme a la guía para historias mayores de
 
 Osvaldo coordinaría la comprobación técnica, Alondra la consistencia documental y Eyner la revisión de valor y aceptación. La Review y Retrospective del cierre se proponen para el **15/12/2026**. El hito queda sujeto a evidencia y a la fecha académica que se confirme.
 
-## Bitácora de cambios
+## Actas de Sprint Review y Sprint Retrospective
 
-| Fecha | Responsable | Acciones y Cambios |
+**Proyecto:** Guía Digital Turística de San Carlos.<br>
+**Curso:** Administración de Proyectos Informáticos, ISW-912.<br>
+**Semana académica:** 9.<br>
+**Preparación:** 29 de noviembre de 2026.<br>
+**Estado:** actas propuestas de simulación para revisión del equipo.
+
+Se desarrolla la entrega de la semana 9 tomando como escenario el **Sprint 4**, el último planificado en detalle en el expediente. Las intervenciones y decisiones del ejercicio son propuestas. Las fechas de sesión no acreditan asistencia ni reuniones celebradas; las aceptaciones se registrarán con la evidencia que el equipo presente.
+
+El calendario de referencia recupera el inicio **07/10/2026** del cronograma respaldado y lo proyecta sobre los cinco Sprints actuales de dos semanas. De esa proyección resultan Sprint 4 del **18/11/2026 al 01/12/2026** y Sprint 5 del **02/12/2026 al 15/12/2026**. Se mantiene la distribución vigente de historias, no la distribución antigua del respaldo.
+
+### Acta propuesta de Sprint Review
+
+#### Fecha duración y participantes
+
+**Fecha propuesta:** 01/12/2026. **Horario:** 19:00–19:30, por acordar con el equipo. **Duración:** 30 minutos. **Modalidad:** sesión con los entregables y el expediente disponibles para inspección.
+
+| Participante previsto | Rol | Participación en el ejercicio |
 |---|---|---|
-| 07/10/2026 | Eyner López Alemán | Creación del archivo README del proyecto. |
-| 13/10/2026 | Osvaldo Zúñiga Pérez | Creación del Product Backlog y planificación del Sprint 1. |
-| 13/10/2026 | Osvaldo Zúñiga Pérez | Integración de los documentos del backlog y planificación del Sprint 1 mediante Pull Request. |
-| 21/10/2026 | Osvaldo Zúñiga Pérez | Incorporación de puntos de historia y criterios de aceptación BDD al backlog. |
-| 21/10/2026 | Eyner López Alemán | Integración de los cambios de documentación mediante Pull Request. |
-| 02/11/2026 | Alondra Rodríguez Méndez | Actualización del ciclo de vida y planificación del Sprint 2. |
-| 03/11/2026 | Alondra Rodríguez Méndez | Corrección de la planificación y documentación del Sprint 2. |
-| 05/11/2026 | Alondra Rodríguez Méndez | Actualización de la duración del proyecto a 10 semanas y creación de portada. |
-| 05/11/2026 | Alondra Rodríguez Méndez | Incorporación de criterios de aceptación y estimación al backlog. |
-| 11/11/2026 | Osvaldo Zúñiga Pérez | Incorporación de subtareas y puntos de esfuerzo al Product Backlog. |
-| 16/11/2026 | Alondra Rodríguez Méndez | Actualización de la planificación del Sprint 3 y de la bitácora del proyecto. 
-| 18/11/2026 | Osvaldo Zúñiga Pérez | Incorporación de la Gestión de Riesgos (R1 a R7 vinculados a PBIs de Sprints 1, 2 y 3) y planes de mitigación y contingencia. ||
-| 18/11/2026 | Osvaldo Zúñiga Pérez | Incorporación de la matriz de riesgos y acciones de contingencia al expediente del proyecto. |
-| 18/11/2026 | Alondra Rodríguez Méndez | Corrección de velocidades, costos y plan de comunicación del proyecto. |
-| 19/11/2026 | Alondra Rodríguez Méndez | Integración de la matriz de riesgos mediante Pull Request #6. |
-| 22/11/2026 | Eyner López Alemán | Integración de las correcciones de documentación mediante Pull Request #5. |
-| 29/11/2026 | Eyner López Alemán | Incorporación de la estimación de costos antes de Gestión de Riesgos, con una tarifa de USD 25 por hora, desglose por integrante y Sprint y un total estimado de USD 30.000 para diez semanas. |
-| 29/11/2026 | Eyner López Alemán | Definición del alcance demostrable y de la matriz de responsabilidades, con decisiones académicas pendientes de confirmación. |
-| 29/11/2026 | Eyner López Alemán | Incorporación del cronograma propuesto, dependencias, épicas y planificación del Sprint 5, conservando 145 puntos y la valoración de USD 30.000. |
-| 29/11/2026 | Eyner López Alemán | Ampliación del tablero con límites de trabajo, comunicación de interesados y comprobación de la DoD mediante evidencias por PBI. |
-| 29/11/2026 | Eyner López Alemán | Ampliación del registro a ocho riesgos, con categorías, objetivos residuales y revisiones propuestas, y definición de dependencias y alternativas de recursos. |
+| Eyner López Alemán | Product Owner | Presentar objetivo y prioridades, escuchar comentarios y registrar decisiones |
+| Alondra Rodríguez Méndez | Scrum Master | Facilitar la conversación y registrar acuerdos y pendientes |
+| Osvaldo Zúñiga Pérez | Developer | Coordinar la demostración y comprobación de los entregables |
+| Turista representado | Interesado simulado | Valorar claridad de búsqueda, horarios, ubicación y contacto |
+| Encargado de negocio representado | Interesado simulado | Valorar exactitud y estado de confirmación de los datos |
 
+#### Sprint Goal y resultado de la revisión
+
+**Objetivo del Sprint 4:** definir cómo los visitantes podrán buscar lugares turísticos y consultar su información mediante tarjetas informativas y fichas que incluyan horarios, ubicación, canales de contacto, servicios y actividades disponibles.
+
+**Dictamen documental inicial:** cumplimiento pendiente de verificación. El expediente describe el objetivo, las tareas y los resultados esperados, pero no vincula sus versiones con comprobaciones y aceptaciones por historia.
+
+La revisión debe determinar si los entregables mostrados cumplen los criterios vigentes y la DoD. Un esquema estático no acredita por sí solo búsqueda en tiempo real, redirecciones o integración de mapas. Cuando el alcance acordado sea conceptual, se registrará cómo se demuestra y cualquier modificación del criterio que corresponda.
+
+#### Historias y comprobación de la DoD
+
+El Sprint contiene **PB-11 a PB-16, con seis puntos cada una y 36 puntos planificados**.
+
+| PBI y responsable | Criterio a comprobar | Evidencia que se debe vincular | Estado documental inicial |
+|---|---|---|---|
+| PB-11, Eyner | Búsqueda con coincidencias, tratamiento de mayúsculas y tildes y mensaje sin resultados | Especificación y casos de demostración del buscador | DoD por verificar; aceptación pendiente |
+| PB-12, Alondra | Tarjeta con foto, nombre, categoría, distrito y acceso al detalle | Ejemplo de tarjeta y comprobación de sus campos y navegación | DoD por verificar; aceptación pendiente |
+| PB-13, Osvaldo | Descripción, horarios por día e indicación de abierto/cerrado | Ficha con horarios y comprobación del indicador | DoD por verificar; aceptación pendiente |
+| PB-14, Osvaldo | Coordenadas, mapa y redirección externa de ubicación | Ficha y comprobación del recorrido de localización; alternativa ante fallas | DoD por verificar; aceptación pendiente |
+| PB-15, Alondra | Accesos oficiales a WhatsApp, llamada y redes | Identificación y comprobación de los canales y aperturas externas | DoD por verificar; aceptación pendiente |
+| PB-16, Eyner | Iconografía uniforme de servicios y lista de actividades | Catálogo de iconos y ejemplo de aplicación en ficha | DoD por verificar; aceptación pendiente |
+
+Para cada fila se registrarán enlace real, versión, comprobación, revisor distinto del autor y decisión fechada del Product Owner. La DoD del proyecto exige actividad realizada, documentación, relación con el objetivo, fuentes cuando correspondan, datos revisados, claridad, revisión de otro integrante y aceptación del PO.
+
+**Resultado del registro:** con los materiales actualmente vinculados no se acredita qué historias cumplen toda la DoD. Esta condición no significa que no exista trabajo fuera del repositorio; exige aportar y revisar su evidencia. Los 36 puntos no se presentan como velocidad obtenida.
+
+#### Retroalimentación de interesados representados
+
+| Papel del ejercicio | Observación simulada | Respuesta propuesta |
+|---|---|---|
+| Turista | Necesita distinguir ubicación, horarios y servicios antes de escoger un lugar | Revisar que tarjeta y ficha sean consistentes y que los datos principales se encuentren con claridad |
+| Encargado de negocio | Necesita conocer cuándo se verificaron sus datos y cuáles siguen pendientes | Diferenciar fuente pública, confirmación directa y dato pendiente; evaluar la fecha de última verificación |
+
+Las respuestas se relacionan con las necesidades e interesados ya identificados en el proyecto. Al realizar la simulación se conservarán las intervenciones efectivamente representadas y las decisiones que resulten.
+
+#### Decisiones propuestas y cambios al Product Backlog
+
+| ID | Decisión para revisión | PBIs relacionados | Responsable propuesto | Estado |
+|---|---|---|---|---|
+| RV4-01 | Vincular evidencia y decisión antes de registrar el cierre de cada historia | PB-11 a PB-16 | Cada responsable; Osvaldo coordina el registro | Propuesta |
+| RV4-02 | Evaluar la precisión de fuente, fecha de consulta y estado de confirmación en fichas y contactos | PB-13 y PB-15; relación con PB-18 | Eyner y Alondra, con apoyo de Osvaldo | Propuesta de refinamiento |
+| RV4-03 | Acordar la correspondencia entre alcance académico, comportamiento esperado y evidencia demostrable | PBIs con interacción funcional | Eyner coordina la consulta de alcance | Pendiente de confirmación |
+
+#### Estado del release frente al cronograma
+
+En la planificación vigente hay **145 puntos**, distribuidos en cinco Sprints: 22, 19, 36, 36 y 32. El cierre previsto del Sprint 4 representaría **113 puntos acumulados planificados**, y Sprint 5 contiene PB-17 a PB-20, con **32 puntos**.
+
+El hito de Sprint 4 es disponer de los resultados de búsqueda, tarjetas, horarios, ubicación, contactos e iconografía. **Estado comprobable:** aceptación pendiente de acreditar por historia. No se determina un porcentaje de avance real ni atraso sin ese registro.
+
+La referencia temporal del ejercicio es cierre de Sprint 4 el **01/12/2026** y Sprint 5 del **02/12/2026 al 15/12/2026**. El presupuesto vigente permanece en USD 6.000 por Sprint y USD 30.000 para diez semanas; no se modifica por esta acta.
+
+### Acta propuesta de Sprint Retrospective
+
+#### Formato fecha y participantes
+
+**Formato:** Start / Stop / Continue.<br>
+**Fecha propuesta:** 01/12/2026.<br>
+**Horario:** 19:30–19:50, después de la Review.<br>
+**Duración:** 20 minutos.<br>
+**Equipo previsto:** Eyner, Alondra y Osvaldo.<br>
+**Facilitación y registro:** Alondra.
+
+Participa únicamente el equipo Scrum. La conversación se centra en prácticas y hechos observables, con oportunidades de mejora y sin atribuir culpas.
+
+#### Qué conservar y qué mejorar con evidencia
+
+| Enfoque | Observación documental | Evidencia disponible | Propuesta |
+|---|---|---|---|
+| Continue | El equipo tiene roles, DoD, responsables y respuestas a riesgos documentados | Secciones Scrum Team, DoD, Sprint 4 y Gestión de Riesgos del README | Conservar esas reglas y utilizarlas al revisar entregables |
+| Stop | El expediente no vincula cada resultado con revisión y aceptación | Planificación de PB-11 a PB-16 y DoD general, sin fichas de cierre enlazadas | Evitar confundir trabajo planificado con trabajo aceptado; es una pauta preventiva, no una conducta atribuida al equipo |
+| Start | El cierre requiere trazabilidad de evidencia, alcance y decisiones | Calendario de referencia y pendientes de la Review | Registrar enlaces/versiones, criterios comprobados, decisiones y seguimiento |
+
+Estas observaciones fundamentan el ejercicio documental. El equipo debe contrastarlas con su experiencia y los materiales que aporte, sin convertir ausencia de registro en prueba de que una actividad no ocurrió.
+
+#### Seguimiento de acciones del Sprint anterior
+
+**Estado documental:** no se aportó un registro de acciones de la Retrospective anterior. Para revisarlo se conservarán, cuando se presenten, identificador, responsable, fecha prevista, estado y evidencia.
+
+Al tratarse de Sprint 4, el seguimiento previo no se marca como no aplicable. Se mantiene pendiente de información y se distinguirá de las tres mejoras nuevas de este ejercicio.
+
+#### Tres acciones de mejora propuestas
+
+| ID | Acción concreta | Responsable |
+|---|---|---|
+| MEJ-01 | Reunir seis fichas de evidencia de PB-11 a PB-16 con versión, criterio comprobado, revisor y decisión o pendiente identificado | Osvaldo coordina; cada autor aporta su resultado |
+| MEJ-02 | Confirmar el alcance demostrable con el docente y acordar fechas e hitos del cierre con el equipo | Eyner |
+| MEJ-03 | Consolidar decisiones, solicitudes de cambio y acuerdos de trabajo revisados por el equipo, con responsables y fecha de revisión | Alondra |
+
+Las tres acciones se presentan para selección y acuerdo en la simulación; sus responsables no se atribuyen como compromisos ya asumidos.
+
+#### Cómo se verificará cada acción
+
+- **MEJ-01:** Eyner comprobará las seis fichas y su trazabilidad. Una ficha puede registrar un pendiente sin convertir el PBI en terminado.
+- **MEJ-02:** Alondra verificará la confirmación del alcance y el calendario acordado. Si solo existe una consulta sin respuesta, se registra el seguimiento y la acción continúa abierta.
+- **MEJ-03:** Osvaldo comprobará que el registro refleja las decisiones y la participación del equipo. Una propuesta escrita no equivale a consenso o aprobación.
+
+Cada acción mantendrá su estado hasta aportar evidencia suficiente para cerrarla. La siguiente revisión se propone para la **Retrospective del 15/12/2026**, vinculada al cierre proyectado de Sprint 5.
+
+#### Incorporación propuesta al siguiente Sprint Backlog
+
+| Tarea de Sprint 5 | Mejora relacionada | Relación con el trabajo previsto | Resultado esperado |
+|---|---|---|---|
+| SB5-M01 | MEJ-01 | Evidencias de Sprint 4 necesarias para revisión, auditoría y consolidación | Seis fichas enlazadas y pendientes visibles |
+| SB5-M02 | MEJ-02 | Criterios de PB-17 y cierre de PB-20 | Alcance confirmado y cronograma acordado, o seguimiento con acción abierta |
+| SB5-M03 | MEJ-03 | Decisiones y acuerdos que alimentan PB-20 | Registro revisado con participación del equipo y seguimiento |
+
+La incorporación al Sprint 5 se propone junto con PB-17 a PB-20. El equipo ajustará capacidad y dependencias antes del compromiso. No se añaden puntos ni horas automáticamente a los 32 puntos y 240 horas presupuestadas.
+
+Las actas desarrollan una simulación del Sprint 4 y tres acciones de mejora para el Sprint 5. La evidencia, las decisiones y los compromisos se actualizarán según lo que el equipo revise y acuerde. Eyner coordinaría su seguimiento y el registro de resultados en la bitácora del proyecto.
+
+### Seguimiento de las acciones de mejora
+
+Los plazos propuestos son MEJ-01 para el 03/12/2026, MEJ-02 para el 04/12/2026 y MEJ-03 para el 07/12/2026, con revisión conjunta el 15/12/2026. Corresponden a la proyección del Sprint 5 y están pendientes de acuerdo del equipo.
+
+### Validación que requiere el equipo
+
+Registrar participantes y tiempos efectivos del ejercicio, evidencias revisadas, resultado de cada criterio y decisiones. Una consulta al docente sin respuesta mantiene abierta la confirmación de alcance. No se reconstruyen reuniones de sprints anteriores sin sus registros.
 
 ## Estimación de costos del proyecto
 
@@ -924,3 +1086,46 @@ Se plantea elaborar internamente los entregables y utilizar los recursos ya disp
 | Fotografías y recursos visuales | Crear o seleccionar material permitido; titulares por identificar | Uso según procedencia y condiciones revisadas; USD 0 supuesto | Alondra | Material propio, autorizado o descripción textual |
 
 Antes de depender de un recurso, su responsable registrará necesidad, modalidad, condiciones aplicables y posibilidad de recuperar los archivos o datos. Las consultas a comercios y los enlaces externos son dependencias; no constituyen por sí mismos contratos. Si aparece una necesidad pagada, el equipo comparará alternativas y documentará su impacto y decisión antes de comprometer gastos. La revisión propuesta del 01/12/2026 cubrirá disponibilidad y condiciones; el seguimiento del 15/12/2026 comprobará las alternativas de salida y los cambios necesarios.
+
+## Cierre del proyecto
+
+### Entrega propuesta para revisar
+
+El paquete de cierre incluiría expediente consistente, relación de evidencias por PBI, actas, cambios y acuerdos revisados, registro de riesgos actualizado y guion de demostración. El informe final resumiría objetivo, alcance logrado, resultados comprobados, limitaciones, decisiones, riesgos pendientes y lecciones del equipo.
+
+La demostración seguiría un recorrido breve de la guía y abriría las evidencias que soporten las decisiones. Cada integrante explicaría los entregables de los que participó y distinguiría resultados logrados de comportamiento futuro especificado.
+
+### Secuencia de cierre
+
+1. Validar el calendario de entregas y registrar el alcance académico confirmado.
+2. Ejecutar o representar las sesiones identificadas como simulación y sustituir sus propuestas por los resultados registrados.
+3. Aportar evidencias, enlace de tablero y participación del equipo en acuerdos; mantener pendientes abiertos cuando corresponda.
+4. Consolidar el expediente, conservando IDs y trazabilidad; registrar cambios de criterios y estimaciones por versión.
+5. Actualizar la bitácora, verificar la versión final del expediente y preparar su entrega académica.
+
+## Bitácora de cambios
+
+| Fecha | Responsable | Acciones y Cambios |
+|---|---|---|
+| 07/10/2026 | Eyner López Alemán | Creación del archivo README del proyecto. |
+| 13/10/2026 | Osvaldo Zúñiga Pérez | Creación del Product Backlog y planificación del Sprint 1. |
+| 13/10/2026 | Osvaldo Zúñiga Pérez | Integración de los documentos del backlog y planificación del Sprint 1 mediante Pull Request. |
+| 21/10/2026 | Osvaldo Zúñiga Pérez | Incorporación de puntos de historia y criterios de aceptación BDD al backlog. |
+| 21/10/2026 | Eyner López Alemán | Integración de los cambios de documentación mediante Pull Request. |
+| 02/11/2026 | Alondra Rodríguez Méndez | Actualización del ciclo de vida y planificación del Sprint 2. |
+| 03/11/2026 | Alondra Rodríguez Méndez | Corrección de la planificación y documentación del Sprint 2. |
+| 05/11/2026 | Alondra Rodríguez Méndez | Actualización de la duración del proyecto a 10 semanas y creación de portada. |
+| 05/11/2026 | Alondra Rodríguez Méndez | Incorporación de criterios de aceptación y estimación al backlog. |
+| 11/11/2026 | Osvaldo Zúñiga Pérez | Incorporación de subtareas y puntos de esfuerzo al Product Backlog. |
+| 16/11/2026 | Alondra Rodríguez Méndez | Actualización de la planificación del Sprint 3 y de la bitácora del proyecto. |
+| 18/11/2026 | Osvaldo Zúñiga Pérez | Incorporación de la Gestión de Riesgos (R1 a R7 vinculados a PBIs de Sprints 1, 2 y 3) y planes de mitigación y contingencia. |
+| 18/11/2026 | Osvaldo Zúñiga Pérez | Incorporación de la matriz de riesgos y acciones de contingencia al expediente del proyecto. |
+| 18/11/2026 | Alondra Rodríguez Méndez | Corrección de velocidades, costos y plan de comunicación del proyecto. |
+| 19/11/2026 | Alondra Rodríguez Méndez | Integración de la matriz de riesgos mediante Pull Request #6. |
+| 22/11/2026 | Eyner López Alemán | Integración de las correcciones de documentación mediante Pull Request #5. |
+| 29/11/2026 | Eyner López Alemán | Incorporación de la estimación de costos antes de Gestión de Riesgos, con una tarifa de USD 25 por hora, desglose por integrante y Sprint y un total estimado de USD 30.000 para diez semanas. |
+| 29/11/2026 | Eyner López Alemán | Definición del alcance demostrable y de la matriz de responsabilidades, con decisiones académicas pendientes de confirmación. |
+| 29/11/2026 | Eyner López Alemán | Incorporación del cronograma propuesto, dependencias, épicas y planificación del Sprint 5, conservando 145 puntos y la valoración de USD 30.000. |
+| 29/11/2026 | Eyner López Alemán | Ampliación del tablero con límites de trabajo, comunicación de interesados y comprobación de la DoD mediante evidencias por PBI. |
+| 29/11/2026 | Eyner López Alemán | Ampliación del registro a ocho riesgos, con categorías, objetivos residuales y revisiones propuestas, y definición de dependencias y alternativas de recursos. |
+| 29/11/2026 | Eyner López Alemán | Incorporación de dos solicitudes de cambio simuladas, diez acuerdos pendientes de consenso, integración de las actas en el README y secuencia de cierre del expediente. |
