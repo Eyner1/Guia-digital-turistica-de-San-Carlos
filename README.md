@@ -253,6 +253,70 @@ R ejecuta, A responde por el resultado, C es consultado e I recibe información.
 
 La responsabilidad de producir cada entregable permanece en su PBI. Cuando Eyner también sea autor, otro integrante debe realizar la revisión cruzada antes de registrar su decisión de aceptación.
 
+## Acuerdos de trabajo
+
+**Versión:** 1.0, preparada para validación.<br>
+**Equipo:** Eyner, Alondra y Osvaldo.<br>
+**Estado:** los diez acuerdos están pendientes de consenso; la sesión de validación todavía no se ha realizado.<br>
+**Facilitación y registro:** Alondra, como Scrum Master.<br>
+**Revisión propuesta:** 15/12/2026, durante la Retrospective del Sprint 5, sujeta al calendario acordado del proyecto.
+
+Estos acuerdos definen la comunicación, el ritmo de trabajo, la calidad, las decisiones y la resolución de desacuerdos del equipo. Su vigencia comenzará cuando los tres integrantes validen la misma versión y quede registrada su conformidad.
+
+### Condiciones de aplicación
+
+Antes de adoptar la versión, cada integrante declarará su franja de disponibilidad y el equipo identificará el canal de coordinación y el tablero compartido. Alondra registrará esa información junto con la fecha efectiva de aprobación. Las cuatro horas laborables del acuerdo AE-01 se contabilizarán únicamente dentro de la disponibilidad declarada por la persona destinataria; los mensajes recibidos fuera de ella se atenderán desde su siguiente franja. Las 40 horas semanales presupuestadas siguen siendo un supuesto de costos y no establecen un horario real de atención.
+
+El expediente y el pull request correspondiente conservarán las decisiones y la conformidad del equipo. El canal de coordinación permitirá avisos y consultas; los acuerdos que afecten al trabajo se trasladarán al registro del proyecto para mantener su trazabilidad.
+
+### Reglas del equipo
+
+1. **AE-01 Recepción de mensajes.** Confirmamos los mensajes de coordinación dentro de cuatro horas laborables de nuestra disponibilidad declarada. Si estamos ausentes, comunicamos la indisponibilidad y quién puede apoyar. **Comprobación:** fecha y hora del mensaje y de su confirmación, contrastadas con la franja registrada. Cada destinatario responde y Alondra revisa las incidencias.
+
+2. **AE-02 Respuesta a consultas.** Respondemos las consultas internas en un máximo de 24 horas desde su recepción o, dentro de ese mismo plazo, indicamos una fecha alternativa y una persona responsable del seguimiento. **Comprobación:** respuesta registrada o compromiso de seguimiento con responsable y fecha. La persona consultada mantiene visible el resultado.
+
+3. **AE-03 Coordinación diaria.** Cada día de trabajo compartimos el avance, la siguiente actividad y los bloqueos. Si no podemos participar en la coordinación, dejamos la actualización escrita antes de terminar nuestra jornada disponible. **Comprobación:** una actualización por integrante y día de trabajo, vinculada con sus tareas. Alondra facilita y cada integrante registra su información.
+
+4. **AE-04 Trabajo visible y límites WIP.** Mantenemos cada tarjeta con PBI, responsable, estado y dependencia. Trabajamos con un máximo de tres tarjetas del equipo en proceso, una principal por persona y dos en revisión. Las tarjetas bloqueadas conservan su estado y cuentan dentro del límite; cuando se alcanza, priorizamos terminar, revisar o desbloquear. **Comprobación:** estados, responsables y cantidades visibles en el tablero. Cada responsable actualiza sus tarjetas y Alondra coordina la revisión.
+
+5. **AE-05 Calidad y aceptación.** Movemos una tarjeta a Finalizado después de comprobar sus criterios y la DoD, adjuntar la versión del entregable y su evidencia, obtener la revisión de otro integrante y registrar la decisión del Product Owner. **Comprobación:** entregable, comprobación, revisor y aceptación fechada por PBI. Cuando Eyner sea autor, Alondra u Osvaldo realizará la revisión cruzada antes de su decisión como PO.
+
+6. **AE-06 Decisiones trazables.** Antes de aplicar una decisión que afecte al trabajo, registramos el asunto, las alternativas, el criterio de elección, la decisión, la fecha, el responsable y los PBIs o documentos afectados. **Comprobación:** registro enlazado desde la tarea o el cambio correspondiente. Quien propone aporta la información y Alondra conserva el registro.
+
+7. **AE-07 Cambios controlados.** Registramos cada solicitud antes de modificar un compromiso del Sprint. El equipo evalúa alcance, tiempo, costo, calidad, riesgos y capacidad; Eyner comunica la decisión de prioridad y aceptación con su justificación y el Sprint de incorporación. **Comprobación:** CR identificada, evaluación, decisión y relación con el backlog. El equipo conserva el Sprint Goal y la DoD al ajustar el trabajo.
+
+8. **AE-08 Desacuerdos y escalamiento.** Damos a cada persona un turno para exponer hechos, intereses y una alternativa, y evaluamos las opciones con criterios relacionados con el objetivo del proyecto. Alondra facilita cuando la conversación directa no resuelve la diferencia. Si persiste tras esa sesión o bloquea una tarea, dejamos constancia y escalamos a Eyner las prioridades y el alcance, a Osvaldo la evaluación técnica y al docente los criterios académicos. **Comprobación:** asunto, alternativas, personas participantes, responsable de resolver y decisión o consulta abierta. El escalamiento de una tarea no sustituye el consenso necesario para aprobar estos acuerdos.
+
+9. **AE-09 Consenso mediante puño de cinco.** Revisamos cada acuerdo por separado y registramos el voto de los tres integrantes sobre la misma versión. Con cero o uno se explican las objeciones y se reformula; con dos se aclaran las reservas; repetimos la ronda hasta obtener tres o más de cada persona. **Comprobación:** votos individuales de 0 a 5, fecha, versión y resultado por acuerdo. Cuando falte una persona o persista una reserva, el acuerdo permanece pendiente. Alondra facilita y cada integrante expresa su propio voto.
+
+10. **AE-10 Participación e integración.** Cada integrante revisa la versión final, aporta ajustes u observaciones y registra su conformidad con la versión identificada. La participación de las tres personas quedará vinculada al commit de incorporación mediante autoría real y evidencia de revisión en el pull request; la coautoría se utilizará únicamente cuando refleje aportes efectivamente realizados. **Comprobación:** conformidad individual, registro de aportes, commit y revisión de la versión. Alondra coordina la recopilación y Eyner y Osvaldo registran sus propias intervenciones.
+
+### Registro de consenso por acuerdo
+
+**Sesión de validación:** pendiente de realizar. La fecha, la modalidad y la versión examinada se registrarán al celebrarla. Para cada acuerdo se conservará el siguiente registro:
+
+- **Acuerdo y versión:** identificador AE-01 a AE-10 y versión revisada.
+- **Votos individuales:** Eyner, pendiente; Alondra, pendiente; Osvaldo, pendiente. Cada voto se sustituirá por el valor efectivamente expresado de 0 a 5.
+- **Objeciones y ajustes:** observaciones de la ronda y modificación que se proponga.
+- **Resultado:** pendiente hasta que los tres votos cumplan el criterio de AE-09.
+- **Evidencia:** fecha efectiva y enlace al registro de la sesión o a las intervenciones de los tres integrantes.
+
+Si se modifica el texto durante la validación, se identificará la nueva versión y se repetirá la votación de los acuerdos afectados. La aprobación de una versión anterior no se trasladará automáticamente a otro texto.
+
+### Conformidad de los integrantes
+
+- **Eyner, Product Owner:** conformidad pendiente. Se registrarán versión aprobada, fecha efectiva y referencia a su intervención.
+- **Alondra, Scrum Master:** conformidad pendiente. Se registrarán versión aprobada, fecha efectiva y referencia a su intervención.
+- **Osvaldo, Developer:** conformidad pendiente. Se registrarán versión aprobada, fecha efectiva y referencia a su intervención.
+
+La publicación del texto en el repositorio no acredita por sí sola la aprobación del equipo. La autoría de un commit tampoco sustituye los votos y la conformidad individual.
+
+### Seguimiento y revisión
+
+Alondra revisará las incidencias durante el seguimiento del Sprint. Cada hallazgo conservará el ID del acuerdo, el hecho observado, su evidencia, la acción correctiva, el responsable y la fecha de seguimiento. Cada integrante responderá por los acuerdos que le correspondan; la facilitación de la Scrum Master no reemplaza esa responsabilidad.
+
+En la Retrospective propuesta para el 15/12/2026 se revisará cada acuerdo y se decidirá mantenerlo o proponer un ajuste. El registro distinguirá **cumplido**, **requiere ajuste** y **sin evidencia suficiente**. Las modificaciones se versionarán y volverán a validarse por los tres integrantes antes de entrar en vigencia.
+
 ## Control de cambios
 
 ### Flujo propuesto de evaluación y decisión
@@ -288,21 +352,6 @@ La decisión quedaría registrada con justificación, responsable, Sprint y cond
 La base permanece en **cinco Sprints de dos semanas, USD 6.000 por Sprint y USD 30.000 por diez semanas**. El Sprint 5 dispone de **240 horas presupuestadas del equipo**. Las diez horas ilustrativas de ambas solicitudes ocuparían parte de esa capacidad, dejando 230 para otras actividades.
 
 La propuesta consiste en reemplazar o posponer tareas de menor prioridad que el equipo identifique, conservando la DoD. La selección concreta quedaría pendiente antes del compromiso. Los USD 250 representarían una asignación dentro del presupuesto, sin sumarse automáticamente al total. Si requirieran horas o pagos adicionales, sería necesaria una nueva decisión presupuestaria. Estas horas no convierten puntos de historia ni constituyen una reestimación aprobada.
-
-## Acuerdos de trabajo
-
-Los diez acuerdos siguientes están **pendientes de consenso**. Los plazos de cuatro horas laborables y 24 horas son ejemplos para discutir dentro de una franja de disponibilidad compartida. La revisión propuesta es el **15/12/2026, durante la Retrospective del Sprint 5**, sujeta al calendario que acuerde el equipo.
-
-1. **Recepción de mensajes:** confirmamos los mensajes de coordinación dentro de cuatro horas laborables de nuestra franja acordada; comprobamos el cumplimiento mediante la respuesta registrada.
-2. **Respuesta a consultas:** respondemos las consultas internas dentro de 24 horas o indicamos un plazo alternativo y responsable; dejamos visible la respuesta o el compromiso de seguimiento.
-3. **Coordinación diaria:** compartimos avance, siguiente actividad y bloqueos en el canal acordado cada día de trabajo; quien no pueda participar registra su actualización antes de cerrar la jornada.
-4. **Trabajo visible:** mantenemos cada tarea con responsable y estado actualizado; antes de iniciar otra actividad revisamos el WIP acordado y ayudamos a terminar trabajo pendiente cuando corresponda.
-5. **Calidad y cierre:** movemos una tarjeta a Finalizado después de comprobar sus criterios y DoD, adjuntar evidencia y registrar revisión de otro integrante y aceptación del Product Owner.
-6. **Decisiones trazables:** registramos alternativas, criterio de elección, decisión, responsable y fecha en el expediente compartido; enlazamos las historias o documentos afectados para facilitar su seguimiento.
-7. **Cambios controlados:** registramos las solicitudes antes de alterar compromisos; el equipo evalúa impactos y el Product Owner comunica la decisión fundamentada con su Sprint y condiciones.
-8. **Desacuerdos respetuosos:** escuchamos a cada integrante y describimos hechos e intereses; cuando no logramos resolver una diferencia, Alondra facilita una conversación y registra el acuerdo o la consulta pendiente.
-9. **Consenso verificable:** utilizamos puño de cinco y proponemos cerrar cuando todos expresen apoyo de tres o más; con cero o uno revisamos objeciones y con dos continuamos la discusión. Registramos los votos únicamente al realizar la dinámica.
-10. **Integración compartida:** los tres integrantes revisamos los acuerdos antes del commit y dejamos constancia de nuestra participación; el commit y la revisión del 15/12/2026 quedan pendientes.
 
 ## Análisis del entorno
 
@@ -1129,3 +1178,4 @@ La demostración seguiría un recorrido breve de la guía y abriría las evidenc
 | 29/11/2026 | Eyner López Alemán | Ampliación del tablero con límites de trabajo, comunicación de interesados y comprobación de la DoD mediante evidencias por PBI. |
 | 29/11/2026 | Eyner López Alemán | Ampliación del registro a ocho riesgos, con categorías, objetivos residuales y revisiones propuestas, y definición de dependencias y alternativas de recursos. |
 | 29/11/2026 | Eyner López Alemán | Incorporación de dos solicitudes de cambio simuladas, diez acuerdos pendientes de consenso, integración de las actas en el README y secuencia de cierre del expediente. |
+| 29/11/2026 | Eyner López Alemán | Preparación de la versión 1.0 de los diez acuerdos de trabajo, con responsables, criterios de comprobación y registros de consenso y conformidad pendientes de validación del equipo. |
