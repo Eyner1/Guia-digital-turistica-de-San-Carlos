@@ -760,6 +760,7 @@ Osvaldo coordinaría la comprobación técnica, Alondra la consistencia document
 | 29/11/2026 | Eyner López Alemán | Definición del alcance demostrable y de la matriz de responsabilidades, con decisiones académicas pendientes de confirmación. |
 | 29/11/2026 | Eyner López Alemán | Incorporación del cronograma propuesto, dependencias, épicas y planificación del Sprint 5, conservando 145 puntos y la valoración de USD 30.000. |
 | 29/11/2026 | Eyner López Alemán | Ampliación del tablero con límites de trabajo, comunicación de interesados y comprobación de la DoD mediante evidencias por PBI. |
+| 29/11/2026 | Eyner López Alemán | Ampliación del registro a ocho riesgos, con categorías, objetivos residuales y revisiones propuestas, y definición de dependencias y alternativas de recursos. |
 
 
 ## Estimación de costos del proyecto
@@ -826,131 +827,66 @@ El total corresponde a la valoración de **1.200 horas de trabajo planificadas**
 
 ## Gestión de Riesgos
 
-En esta sección se identifican y administran los riesgos del proyecto de la Guía Digital Turística de San Carlos. Se toman en cuenta las dependencias con servicios externos, las adquisiciones tecnológicas, los factores del entorno local y la disponibilidad de los integrantes del Scrum Team, basados en el avance de los Sprints 1, 2 y 3.
+Esta propuesta conserva los riesgos R1–R7 del expediente vigente e incorpora R8 para revisar la procedencia del material visual. Las categorías, tareas complementarias, valoraciones objetivo y fechas siguientes se presentan para acuerdo del equipo; no acreditan respuestas ejecutadas ni riesgos resueltos.
 
-### 1. Registro de Riesgos (Ordenados por probabilidad)
+### Criterios de valoración y prioridad
 
-R1. Si los administradores de los negocios turísticos no responden o tardan en validar sus datos, el equipo no podrá confirmar horarios, ubicación ni formas de contacto a tiempo (asociado a PB-01 y PB-03).  
-Es una amenaza.  
-Probabilidad 3  
-Impacto 3  
-Resultado 9.
+La probabilidad (P) y el impacto (I) utilizan valores de 1 a 3: bajo, medio y alto. El producto P × I determina una prioridad uniforme: **1–3 baja, 4 media y 6–9 alta**. En R7, el impacto y el resultado llevan signo positivo porque representan beneficio potencial. Su prioridad expresa el interés por aprovechar la oportunidad.
 
-R2. Si el diseño visual de la interfaz resulta muy pesado o con imágenes grandes, la aplicación tardará mucho en cargar en teléfonos móviles con mala señal en zonas rurales de San Carlos (asociado a PB-07 y PB-09).  
-Es una amenaza.  
-Probabilidad 3  
-Impacto 2  
-Resultado 6.
+Se propone atender primero R1, con nueve puntos. Entre las amenazas empatadas en seis, el orden propuesto es R2, R3, R5 y R4: R2 tiene mayor probabilidad; R3 puede producir retrabajo en datos y filtros; R5 compromete la continuidad de varias especificaciones; R4 dispone de una alternativa sencilla mediante enlaces y coordenadas. El orden deberá revisarse si cambia la exposición o una dependencia bloquea el Sprint. R6 y R8 requieren atención media; R7 se gestiona como oportunidad, sin desplazar automáticamente las amenazas críticas.
 
-R3. Si el modelo de datos no define bien cómo relacionar lugares que pertenecen a más de una categoría turística, los filtros de búsqueda mostrarán resultados incompletos o duplicados (asociado a PB-08 y PB-10).  
-Es una amenaza.  
-Probabilidad 2  
-Impacto 3  
-Resultado 6.
+### Registro ampliado propuesto
 
-R4. Si la herramienta externa de mapas limita las consultas gratuitas, cambia sus condiciones o tiene poca precisión en caminos rurales, la guía no podrá mostrar la ubicación interactiva ni calcular rutas (dependencia de terceros, asociado a PB-14).  
-Es una amenaza.  
-Probabilidad 2  
-Impacto 3  
-Resultado 6.
+En la columna objetivo, cada pareja corresponde a P/I. Para amenazas se estima el riesgo residual que se buscaría alcanzar después de aplicar y comprobar los controles. En R7 se propone aumentar la posibilidad de obtener el beneficio. Las fechas corresponden a **2026**: revisión inicial el **01/12** y seguimiento el **15/12**, sujetos a acuerdo y disponibilidad del equipo.
 
-R5. Si el Developer tiene contratiempos de salud o de tiempo, el desarrollo del modelo de datos y las especificaciones técnicas se atrasarían al ser el único programador del equipo (asociado a PB-05, PB-08 y PB-17).  
-Es una amenaza.  
-Probabilidad 2  
-Impacto 3  
-Resultado 6.
+| ID y situación | Categoría y tipo | P/I actual | Valor y prioridad | Dueño propuesto y respuesta | PBI y tarea propuesta | Objetivo posterior a controles | Revisiones propuestas |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| R1: comercios no responden | Información externa; amenaza | 3/3 | 9; alta | Alondra; mitigar | PB-01/PB-03: protocolo breve y registro de contactos | 2/2 = 4; media | 01/12 y 15/12 |
+| R2: interfaz lenta en móviles | Calidad y conectividad; amenaza | 3/2 | 6; alta | Alondra y Osvaldo; mitigar | PB-07/PB-09: vistas ligeras y comprobación de navegación | 2/2 = 4; media | 01/12 y 15/12 |
+| R3: categorías generan duplicados | Datos y diseño; amenaza | 2/3 | 6; alta | Osvaldo; mitigar | PB-08/PB-10: relación múltiple y diez casos de clasificación | 1/3 = 3; baja | 01/12 y 15/12 |
+| R4: falla el servicio de mapas | Dependencia tecnológica; amenaza | 2/3 | 6; alta | Osvaldo; mitigar | PB-14: coordenadas, dirección y enlaces externos | 2/1 = 2; baja | 01/12 y 15/12 |
+| R5: indisponibilidad del Developer | Personas y continuidad; amenaza | 2/3 | 6; alta | Osvaldo y Alondra; mitigar | PB-05/PB-08/PB-17: documentación compartida y transferencia | 2/2 = 4; media | 01/12 y 15/12 |
+| R6: contactos o enlaces cambian | Calidad de información; amenaza | 2/2 | 4; media | Alondra; mitigar | PB-15/PB-18: registro de canales y auditoría | 2/1 = 2; baja | 01/12 y 15/12 |
+| R7: una entidad comparte datos | Colaboración institucional; oportunidad | 2/+2 | +4; media | Eyner; explotar | PB-04/PB-19: preparar solicitud y criterios para contrastar datos | 3/+2 = +6; oportunidad alta | 01/12 y 15/12 |
+| R8 nuevo propuesto: fotos sin procedencia o uso definido | Contenido y derechos de uso; amenaza | 2/2 propuesta | 4; media | Alondra; mitigar | PB-01/PB-07/PB-12/PB-20: registro de procedencia y condiciones | 1/2 = 2; baja | 01/12 y 15/12 |
 
-R6. Si los negocios turísticos cambian sus números de WhatsApp o enlaces a redes sin previo aviso, los visitantes encontrarán botones que no funcionan al intentar comunicarse (dependencia de terceros, asociado a PB-15 y PB-18).  
-Es una amenaza.  
-Probabilidad 2  
-Impacto 2  
-Resultado 4.
+Los objetivos posteriores son hipótesis de planificación. El equipo mantendrá las valoraciones actuales hasta revisar evidencia suficiente; registrará entonces la valoración observada y su justificación. En R8, tanto la valoración inicial como su incorporación están pendientes de acuerdo.
 
-R7. Si la Cámara de Turismo o la Municipalidad de San Carlos decide respaldar la propuesta y comparte su lista oficial de comercios, aumentará la velocidad de validación y la credibilidad del proyecto (oportunidad externa, asociada a PB-04 y PB-19).  
-Es una oportunidad.  
-Probabilidad 2  
-Impacto positivo 2  
-Resultado 4.
+### Mapa de calor propuesto
 
-### 2. Matriz de probabilidad e impacto
+| Probabilidad / impacto | Impacto 1 bajo | Impacto 2 medio | Impacto 3 alto |
+| --- | --- | --- | --- |
+| 3 alta | Baja: 3 | Alta: R2 (6) | Alta: R1 (9) |
+| 2 media | Baja: 2 | Media: R6 y R8 (4); R7 oportunidad (+4) | Alta: R3, R4 y R5 (6) |
+| 1 baja | Baja: 1 | Baja: 2 | Baja: 3 |
 
-La calificación se basa en una escala de 1 a 3 para probabilidad e impacto:
-- **R1** tiene probabilidad alta (3) e impacto alto (3), alcanzando 9 puntos.
-- **R2** tiene probabilidad alta (3) e impacto medio (2), alcanzando 6 puntos.
-- **R3, R4 y R5** tienen probabilidad media (2) e impacto alto (3), alcanzando 6 puntos cada uno.
-- Estos cinco riesgos quedan ubicados en la **zona roja** (6 o 9 puntos), por lo que requieren atención prioritaria.
-- **R6** tiene probabilidad media (2) e impacto medio (2), quedando en la **zona amarilla** con 4 puntos.
-- **R7** tiene probabilidad media (2) e impacto positivo medio (2), ubicándose en la misma posición (4 puntos), pero representando un beneficio por tratarse de una oportunidad.
+Los ocho identificadores están ubicados. R7 comparte coordenadas de valoración con dos amenazas, pero conserva su interpretación de beneficio y su gestión como oportunidad. La regla de prioridad es uniforme también en las celdas sin riesgos asignados.
 
-Los dos riesgos más críticos son **R1** (falta de respuesta de comercios locales para validar datos) y **R2** (problemas de rendimiento y carga lenta de la interfaz en conexiones móviles rurales).
+### Medidas preventivas por riesgo
 
-#### Cuadrante de distribución
+- **R1. Falta de respuesta de comercios turísticos locales:** Crear y aplicar un protocolo de contacto rápido mediante WhatsApp y llamadas breves, con un cuestionario de máximo 5 preguntas clave que se responda en menos de 3 minutos. Priorizar los comercios que ya tengan presencia digital activa.
+- **R2. Lentitud de la interfaz en teléfonos móviles con baja señal:** Diseñar prototipos bajo el enfoque *mobile-first* con componentes visuales ligeros, optimizar y comprimir imágenes en formatos modernos (como WebP) y evitar animaciones o librerías pesadas.
+- **R3. Errores al filtrar lugares con múltiples categorías:** Diseñar una relación de muchos a muchos en el modelo conceptual de datos del Sprint 3 y validar la clasificación con al menos 10 lugares reales de prueba antes de cerrar la estructura de la base de datos.
+- **R4. Fallas o límites de uso en la herramienta externa de mapas:** Diseñar la solución desacoplada mediante enlaces web universales hacia Google Maps y Waze utilizando coordenadas GPS directas, sin depender obligatoriamente de un mapa incrustado de pago.
+- **R5. Atrasos técnicos por indisponibilidad del Developer:** Mantener explicados todos los diagramas, modelos de datos y decisiones técnicas en archivos Markdown dentro del repositorio Git, realizando transferencias semanales para que el resto del equipo conozca el diseño técnico.
+- **R6. Enlaces de contacto rotos o números de teléfono cambiados:** Solicitar líneas telefónicas principales y verificar los enlaces de redes sociales durante el levantamiento inicial, planificando una auditoría de enlaces en el PB-18.
+- **R7. Oportunidad: Apoyo y datos oficiales de la Cámara de Turismo o Municipalidad:** Enviar una carta formal académica a la Cámara de Turismo y a la Municipalidad de San Carlos presentando la guía y solicitando su retroalimentación sobre las categorías turísticas definidas en PB-04.
+- **R8. Procedencia del material visual:** registrar autor o titular, fuente, condiciones de uso y autorización cuando corresponda antes de incorporar imágenes al prototipo o al expediente.
 
-| Probabilidad / Impacto | Impacto 1 (Bajo) | Impacto 2 (Medio) | Impacto 3 (Alto) |
-|:---:|:---:|:---:|:---:|
-| **Probabilidad 3 (Alta)** | Verde (3) | **Zona Roja:** R2 (6) | **Zona Roja:** R1 (9) |
-| **Probabilidad 2 (Media)** | Verde (2) | **Zona Amarilla:** R6 (4), *R7 (Oportunidad, +4)* | **Zona Roja:** R3 (6), R4 (6), R5 (6) |
-| **Probabilidad 1 (Baja)** | Verde (1) | Verde (2) | Amarillo (3) |
+### Disparadores y contingencias
 
-### 3. Plan de Mitigación y Contingencia
+- **R1.** Tras dos intentos y cinco días hábiles sin respuesta, consultar fuentes públicas identificables y marcar los datos pendientes de confirmación. Conservar fecha, canal y resultado del contacto; no presentar silencio como autorización o validación.
+- **R2.** Si una prueba acordada de navegación supera tres segundos en móvil, simplificar imágenes y priorizar texto, horarios y contacto. Cuando solo exista un prototipo estático, registrar una revisión de diseño; el tiempo de carga requerirá una versión navegable y condiciones de prueba definidas.
+- **R3.** Si un lugar aparece duplicado o desaparece al combinar categorías, revisar el modelo y los diez casos previstos. Como contingencia, proponer una categoría principal y etiquetas secundarias, documentando el impacto antes de cambiar la especificación.
+- **R4.** Si el mapa incrustado falla, exige condiciones incompatibles o no representa bien una ubicación, utilizar dirección escrita, coordenadas y enlace externo. Mantener la alternativa en la ficha prevista y comprobar su correspondencia con el lugar.
+- **R5.** Si la indisponibilidad supera tres días, redistribuir recopilación y redacción usando documentación compartida. Reprogramar las tareas técnicas que requieran especialización y evaluar el impacto sobre PB-05, PB-08 y PB-17 en el siguiente ajuste del Sprint.
+- **R6.** Ante un enlace roto o teléfono incorrecto, marcar el canal pendiente de actualización y retirar su uso del ejemplo de ficha hasta confirmarlo. Conservar la dirección y otros datos verificados, con fecha de la última revisión.
+- **R7.** Si una entidad ofrece un directorio, registrar procedencia, vigencia y condiciones, y contrastarlo antes de incorporarlo. Si no responde, continuar la investigación prevista; cualquier mención de colaboración dependerá de una participación efectiva, sin atribuir respaldo institucional por anticipado.
+- **R8.** Si no puede establecerse la procedencia o una condición de uso compatible, sustituir la imagen por material propio o autorizado; como alternativa, usar una descripción textual. Registrar autor o titular, fuente, condición de uso y autorización cuando corresponda antes de incluirla en prototipos o entrega.
 
-A continuación se detalla la acción preventiva (mitigación) y el plan de acción en caso de que ocurra (contingencia con su disparador) para cada uno de los riesgos identificados:
+En cada revisión propuesta, el dueño registrará estado, evidencia, valoración observada, acción siguiente y fecha. El cierre requerirá comprobar la respuesta y su efecto; una tarea redactada no basta. Si una contingencia modifica alcance, plazo o costo, se tramitará mediante el registro de cambios propuesto para el proyecto.
 
-**R1. Falta de respuesta de comercios turísticos locales**
-- **Mitigación preventiva:** Crear y aplicar un protocolo de contacto rápido mediante WhatsApp y llamadas breves, con un cuestionario de máximo 5 preguntas clave que se responda en menos de 3 minutos. Priorizar los comercios que ya tengan presencia digital activa.
-- **Plan de contingencia (Disparador):** Si un comercio no responde en un plazo de 5 días hábiles tras dos intentos de contacto, se consultarán fuentes públicas confiables (ICT, páginas oficiales o redes verificadas) y se marcará la ficha con la etiqueta *"Pendiente de confirmación presencial"*, evitando retrasar el catálogo.
-- **Responsable:** Alondra (Scrum Master).
-- **Frecuencia de revisión:** Semanalmente durante las reuniones de seguimiento del Sprint 1.
-
-**R2. Lentitud de la interfaz en teléfonos móviles con baja señal**
-- **Mitigación preventiva:** Diseñar prototipos bajo el enfoque *mobile-first* con componentes visuales ligeros, optimizar y comprimir imágenes en formatos modernos (como WebP) y evitar animaciones o librerías pesadas.
-- **Plan de contingencia (Disparador):** Si las pruebas de navegación en red móvil muestran tiempos de carga mayores a 3 segundos, simplificar la vista inicial ocultando imágenes secundarias y mostrando primero el texto básico, horarios y botones de contacto directo.
-- **Responsable:** Alondra (Scrum Master / Prototipado) y Osvaldo (Developer).
-- **Frecuencia de revisión:** En las sesiones de revisión del Sprint 3.
-
-**R3. Errores al filtrar lugares con múltiples categorías**
-- **Mitigación preventiva:** Diseñar una relación de muchos a muchos en el modelo conceptual de datos del Sprint 3 y validar la clasificación con al menos 10 lugares reales de prueba antes de cerrar la estructura de la base de datos.
-- **Plan de contingencia (Disparador):** Si durante las pruebas de filtrado un lugar aparece duplicado o no se muestra, establecer una categoría principal obligatoria para cada lugar y manejar las demás opciones como etiquetas secundarias de búsqueda.
-- **Responsable:** Osvaldo (Developer).
-- **Frecuencia de revisión:** Al entregar el modelo de datos del Sprint 3.
-
-**R4. Fallas o límites de uso en la herramienta externa de mapas**
-- **Mitigación preventiva:** Diseñar la solución desacoplada mediante enlaces web universales hacia Google Maps y Waze utilizando coordenadas GPS directas, sin depender obligatoriamente de un mapa incrustado de pago.
-- **Plan de contingencia (Disparador):** Si el mapa incrustado falla, no carga o supera la cuota gratuita, activar una vista de respaldo en la ficha técnica con la dirección por señas, las coordenadas en texto y un botón directo que abra la ruta en la aplicación de mapas del teléfono.
-- **Responsable:** Osvaldo (Developer).
-- **Frecuencia de revisión:** Al iniciar la planificación técnica del módulo de mapas.
-
-**R5. Atrasos técnicos por indisponibilidad del Developer**
-- **Mitigación preventiva:** Mantener explicados todos los diagramas, modelos de datos y decisiones técnicas en archivos Markdown dentro del repositorio Git, realizando transferencias semanales para que el resto del equipo conozca el diseño técnico.
-- **Plan de contingencia (Disparador):** Si el Developer se ausenta más de 3 días por enfermedad o fuerza mayor, la Scrum Master y el Product Owner continuarán con la redacción y organización de datos usando las plantillas ya aprobadas, posponiendo las tareas técnicas complejas hasta su regreso.
-- **Responsable:** Scrum Team (Osvaldo y Alondra).
-- **Frecuencia de revisión:** Semanalmente en cada reunión de equipo.
-
-**R6. Enlaces de contacto rotos o números de teléfono cambiados**
-- **Mitigación preventiva:** Solicitar líneas telefónicas principales y verificar los enlaces de redes sociales durante el levantamiento inicial, planificando una auditoría de enlaces en el PB-18.
-- **Plan de contingencia (Disparador):** Si se detecta un enlace roto o un número que ya no pertenece al comercio, ocultar temporalmente el botón correspondiente y mostrar la leyenda *"Contacto en proceso de actualización"*, manteniendo visible la dirección física.
-- **Responsable:** Alondra (Scrum Master).
-- **Frecuencia de revisión:** Al cierre de cada Sprint (Sprint Review).
-
-**R7. Oportunidad: Apoyo y datos oficiales de la Cámara de Turismo o Municipalidad**
-- **Plan de aprovechamiento:** Enviar una carta formal académica a la Cámara de Turismo y a la Municipalidad de San Carlos presentando la guía y solicitando su retroalimentación sobre las categorías turísticas definidas en PB-04.
-- **Plan de contingencia (Acción ante respuesta positiva):** Si alguna de las entidades comparte sus listas o directorios oficiales, cruzar los datos de inmediato con el catálogo para acelerar la validación e incorporar una mención institucional en los agradecimientos del proyecto.
-- **Responsable:** Eyner (Product Owner).
-- **Frecuencia de revisión:** Durante el desarrollo de los Sprints 2 y 3.
-
-#### Matriz integral de mitigación y contingencia
-
-| ID | Riesgo identificado | PBI asociado | Tipo | Prob. | Imp. | Total | Prioridad | Estrategia | Mitigación preventiva | Disparador (Contingencia si ocurre) | Dueño | Revisión |
-|:---:|---|:---:|:---:|:---:|:---:|:---:|:---:|---|---|---|---|---|
-| **R1** | Falta de respuesta de comercios locales | PB-01, PB-03 | Amenaza | 3 | 3 | 9 | Alta (Roja) | Mitigar | Protocolo ágil de contacto por WhatsApp (máx. 5 preguntas). | Si no responden en 5 días tras 2 intentos, consultar fuentes públicas y marcar *"Pendiente de confirmación"*. | Alondra (SM) | Semanal (Sprint 1) |
-| **R2** | Lentitud de interfaz en conexiones móviles | PB-07, PB-09 | Amenaza | 3 | 2 | 6 | Alta (Roja) | Mitigar | Diseño mobile-first con imágenes comprimidas y sin componentes pesados. | Si la carga supera 3 segundos en móvil, activar vista ligera con texto básico y carga bajo demanda. | Alondra / Osvaldo | Revisiones Sprint 3 |
-| **R3** | Errores en filtrado por categorías múltiples | PB-08, PB-10 | Amenaza | 2 | 3 | 6 | Alta (Roja) | Mitigar | Modelar relación muchos a muchos y probar con 10 casos reales. | Si un lugar se duplica o no filtra, usar una categoría principal y las demás como etiquetas. | Osvaldo (Dev) | Entrega modelo Sprint 3 |
-| **R4** | Fallas o límites en servicio externo de mapas | PB-14 | Amenaza | 2 | 3 | 6 | Alta (Roja) | Mitigar | Enlaces web universales con coordenadas GPS directas a Google Maps / Waze. | Si el mapa incrustado falla o supera cuotas, mostrar coordenadas escritas, dirección y botón externo. | Osvaldo (Dev) | Planificación PB-14 |
-| **R5** | Atraso técnico por ausencia del Developer | PB-05, PB-08 | Amenaza | 2 | 3 | 6 | Alta (Roja) | Mitigar | Documentar arquitectura y modelos en Markdown en Git y compartir avances. | Si se ausenta más de 3 días, el equipo avanza documentación con plantillas y pospone tareas complejas. | Osvaldo / Alondra | Semanal |
-| **R6** | Enlaces rotos o cambio de teléfonos | PB-15, PB-18 | Amenaza | 2 | 2 | 4 | Media (Amarilla) | Mitigar | Registrar canales formales principales y programar auditorías periódicas. | Si falla un enlace, ocultar el botón y mostrar *"Contacto en proceso de actualización"*. | Alondra (SM) | Cierre de Sprint |
-| **R7** | Respaldo y datos oficiales de Cámara o Municipio | PB-04, PB-19 | Oportunidad | 2 | +2 | +4 | Media (Amarilla) | Explotar | Enviar nota académica formal presentando la guía y consultando categorías. | Si comparten su directorio, cruzar datos de inmediato con el catálogo y agregar respaldo oficial. | Eyner (PO) | Sprints 2 y 3 |
-
-### 4. Incorporación de Acciones de Mitigación al Sprint Backlog
+### Incorporación de acciones de mitigación al Sprint Backlog
 
 Las medidas preventivas y de contingencia se incorporan a las tareas de cada Sprint:
 
@@ -968,3 +904,23 @@ Las medidas preventivas y de contingencia se incorporan a las tareas de cada Spr
 - **Preparación de Sprints Posteriores:**
   - **PB-14 (Osvaldo - Dev):** *[Mitigación R4]* Definir uso de coordenadas GPS directas y enlaces universales para evitar fallos por cuotas de mapas.
   - **PB-15 y PB-18 (Alondra - SM):** *[Mitigación R6]* Establecer procedimiento de auditoría periódica de enlaces y botones de contacto.
+
+- **Sprint 5:**
+  - **PB-18 (Alondra):** comprobar contactos y enlaces, con fecha y resultados de auditoría.
+  - **PB-20 (Scrum Team):** revisar procedencia y condiciones del material visual, registrar las respuestas y mantener visibles los riesgos pendientes.
+
+## Dependencias y adquisiciones
+
+Se plantea elaborar internamente los entregables y utilizar los recursos ya disponibles. El **gasto adicional previsto es USD 0**, conforme al supuesto académico del README. Esa cifra no verifica precios o planes actuales ni elimina el esfuerzo del equipo: la valoración de USD 30.000 ya contempla sus horas planificadas. Ninguna fila representa una compra, contrato o colaboración confirmada.
+
+| Necesidad | Hacer o comprar y proveedor previsto | Modalidad propuesta y costo adicional | Responsable propuesto | Alternativa de salida |
+| --- | --- | --- | --- | --- |
+| Expediente y especificaciones | Hacer con el Scrum Team | Trabajo interno; USD 0 adicional | Equipo | Archivos locales organizados y copia del expediente |
+| Repositorio y respaldo | Usar GitHub, según disponibilidad supuesta | Servicio bajo sus condiciones, por revisar; USD 0 supuesto | Osvaldo | Copia Git local y exportación de documentos |
+| Tablero de seguimiento | Usar Trello, según disponibilidad supuesta | Servicio bajo sus condiciones, por revisar; USD 0 supuesto | Alondra | Tablero en archivo compartido con responsables y estados |
+| Edición de documentos técnicos | Usar Visual Studio Code disponible | Herramienta bajo su licencia, por revisar; USD 0 supuesto | Osvaldo | Otro editor disponible y formatos abiertos |
+| Ubicaciones y rutas | Preparar enlaces a Google Maps o Waze | Dependencia externa; sin integración pagada prevista; USD 0 supuesto | Osvaldo | Dirección y coordenadas en texto |
+| Datos de comercios y entidades | Recopilar y contrastar; fuentes por identificar | Consulta o colaboración, sin contratación prevista; USD 0 | Eyner y Alondra | Fuentes públicas identificables y pendientes señalados |
+| Fotografías y recursos visuales | Crear o seleccionar material permitido; titulares por identificar | Uso según procedencia y condiciones revisadas; USD 0 supuesto | Alondra | Material propio, autorizado o descripción textual |
+
+Antes de depender de un recurso, su responsable registrará necesidad, modalidad, condiciones aplicables y posibilidad de recuperar los archivos o datos. Las consultas a comercios y los enlaces externos son dependencias; no constituyen por sí mismos contratos. Si aparece una necesidad pagada, el equipo comparará alternativas y documentará su impacto y decisión antes de comprometer gastos. La revisión propuesta del 01/12/2026 cubrirá disponibilidad y condiciones; el seguimiento del 15/12/2026 comprobará las alternativas de salida y los cambios necesarios.
