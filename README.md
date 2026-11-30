@@ -330,61 +330,137 @@ Estas etapas se desarrollarán de forma organizada durante las 10 semanas. Algun
 
 
 ## Criterios de aceptación generales
+
 Para considerar terminado cada elemento del Product Backlog, se debe cumplir con lo siguiente:
 
-    - La información debe estar relacionada con el objetivo del proyecto.
-    - El resultado debe estar documentado.
-    -La información debe tener una fuente identificable cuando corresponda.
-    -Los datos no confirmados deben señalarse como pendientes de verificación.
-    -Los documentos deben ser revisados por el equipo.
-    -El resultado debe ser comprensible y útil para la propuesta final.
+- La información debe estar relacionada con el objetivo del proyecto.
+- El resultado debe estar documentado.
+- La información debe tener una fuente identificable cuando corresponda.
+- Los datos no confirmados deben señalarse como pendientes de verificación.
+- Los documentos deben ser revisados por el equipo.
+- El resultado debe ser comprensible y útil para la propuesta final.
 
 ## Seguimiento diario del trabajo
 
-Durante cada Sprint, el equipo utilizará un seguimiento de actividades para conocer el avance del trabajo y detectar posibles dificultades.
+Durante cada Sprint, el equipo utilizará el tablero para conocer el avance, detectar bloqueos y revisar las dependencias del trabajo.
 
-Se utilizará un tablero con las siguientes columnas:
-| Columna | Descripción |
-|---|---|
-| Pendiente | Actividades que todavía no han iniciado. |
-| En proceso | Actividades que se están realizando. |
-| En revisión | Actividades terminadas que necesitan revisión. |
-| Finalizado | Actividades revisadas y aceptadas. |
+### Configuración del tablero
 
-##Preguntas de seguimiento
+El tablero de seguimiento utilizaría la herramienta acordada por el equipo y las columnas y límites siguientes. **El enlace operativo está pendiente de incorporar**; su funcionamiento se comprobará mediante el acceso al tablero y sus tarjetas.
+
+| Columna | Condición de entrada y salida | Límite propuesto |
+| --- | --- | --- |
+| Pendiente | Tarea identificada, con responsable, criterio y dependencia | Sin límite fijo |
+| En proceso | Trabajo iniciado por el responsable | Máximo 3 tarjetas del equipo y una principal por persona |
+| En revisión | Evidencia preparada y revisión solicitada a otra persona | Máximo 2 tarjetas |
+| Finalizado | Criterios y DoD verificados, con revisión y aceptación registradas | Sin límite fijo |
+
+Una tarjeta bloqueada mantendría su estado y contaría dentro del WIP; añadiría causa, fecha y persona de apoyo. Al alcanzar un límite, el equipo priorizaría revisar, terminar o desbloquear antes de iniciar otra tarea.
+
+### Tarjetas preparadas para el arranque del Sprint 5
+
+La colocación inicial siguiente es una propuesta. Al montar el tablero se registrará el estado que el equipo confirme.
+
+| Tarjeta | Responsable propuesto | Fecha objetivo | Evidencia esperada |
+| --- | --- | --- | --- |
+| PB-17 | Osvaldo | 07/12/2026 | Especificación y comprobación del mecanismo de datos según alcance |
+| PB-18 | Alondra | 09/12/2026 | Registro de auditoría de enlaces y contactos |
+| PB-19 | Eyner | 10/12/2026 | Análisis de beneficios, limitaciones y riesgos |
+| PB-20 | Equipo, coordina Alondra | 15/12/2026 | Expediente integrado y revisión final |
+| SB5-M01 | Osvaldo | 03/12/2026 | Seis fichas de evidencia del Sprint 4 |
+| SB5-M02 | Eyner | 04/12/2026 | Alcance confirmado y cronograma acordado; si falta respuesta, seguimiento registrado y acción abierta |
+| SB5-M03 | Alondra | 07/12/2026 | Registro de decisiones y acuerdos revisados |
+
+Las tres tareas de mejora se relacionarían con PB-20 y con los PBIs afectados, evitando duplicar tarjetas o contabilizar trabajo dos veces. El responsable mantendría en cada tarjeta criterio de cierre, enlace/versionado de evidencia, revisor y decisión del PO. Si una historia se divide, las subtareas quedarán relacionadas con su PBI.
+
+### Preguntas de seguimiento
 
 Durante las reuniones de seguimiento, cada integrante puede responder:
 
-    1. ¿Qué actividad realicé desde la última reunión?
-    2. ¿Qué actividad voy a realizar ahora?
-    3. ¿Tengo algún problema que pueda retrasar mi trabajo?
+1. ¿Qué actividad realicé desde la última reunión?
+2. ¿Qué actividad voy a realizar ahora?
+3. ¿Tengo algún problema que pueda retrasar mi trabajo?
 
 ## Plan de comunicación
 
-El equipo utilizará diferentes medios de comunicación para coordinar actividades, dar seguimiento a las tareas y resolver inconvenientes durante los 5 Sprints.
 
-| Comunicación | Participantes | Frecuencia | Medio | Responsable |
-|---|---|---|---|---|
-| Reunión de planificación | Todo el equipo | Inicio de cada Sprint | Reunión virtual o presencial | Scrum Master |
-| Seguimiento diario | Todo el equipo | Diario | WhatsApp o Trello | Scrum Master |
-| Revisión de entregables | Equipo y Product Owner | Final de cada Sprint | Reunión y GitHub | Product Owner |
-| Comunicación de bloqueos | Integrante involucrado y equipo | Cuando sea necesario | WhatsApp | Integrante que identifica el bloqueo |
-| Revisión académica | Equipo y profesor | Según indicaciones del curso | Medio establecido por el profesor | Equipo |
+Los siguientes plazos operativos son propuestas para acordar. La franja compartida de disponibilidad quedaría registrada con los Working Agreements; las 40 horas presupuestadas no prueban un horario real de atención.
+
+| Destinatario y propósito | Información | Frecuencia o disparador | Canal propuesto | Responsable |
+| --- | --- | --- | --- | --- |
+| Equipo, coordinación diaria | Avance, siguiente tarea y bloqueos | Cada día de trabajo | Canal del equipo y tablero | Alondra facilita; cada integrante informa |
+| Equipo, planificación | Objetivo, tareas, capacidad y dependencias | Inicio de Sprint | Reunión y registro escrito | Todo el equipo; Alondra coordina |
+| Equipo, decisiones y cambios | Alternativas, impactos, decisión y seguimiento | Al surgir una decisión o CR | Registro del expediente y enlace desde tablero | Eyner decide prioridades; Alondra registra |
+| Turistas o visitantes consultados | Necesidades de información y observaciones sobre ejemplos | En la consulta y cuando se requiera validar una corrección | Instrumento o entrevista acordados | Eyner |
+| Negocios y encargados | Datos que se solicita confirmar y estado de validación | Contacto inicial; seguimiento si pasan cinco días hábiles | Canal oficial disponible y bitácora de consultas | Alondra |
+| Cámara o Municipalidad | Solicitud concreta de datos o categorías y estado de respuesta | Al preparar consulta; seguimiento acordado | Medio institucional identificado | Eyner |
+| Interesados de Review | Entregables, pendientes y decisiones sobre producto | Cierre de Sprint | Reunión y acta; representación declarada en simulaciones | Eyner |
+| Docente | Alcance demostrable, dudas y entregas académicas | Según convocatoria; consulta de alcance con objetivo 04/12 | Medio indicado por el docente | Eyner con apoyo del equipo |
+
+La recepción de mensajes internos se confirmaría dentro de cuatro horas laborables acordadas. Las consultas se responderían en 24 horas o con un compromiso alternativo visible. Las decisiones quedarían por escrito con responsable y fecha.
+
+Ante un bloqueo, la persona afectada informaría sus hechos y el efecto sobre el objetivo. Alondra facilitaría la búsqueda de solución; Eyner participaría si afecta prioridades o alcance. Una condición académica no resuelta se consultaría al docente, conservando el estado pendiente y el próximo seguimiento. Estos plazos son internos y no se atribuyen como compromisos de respuesta a personas externas.
 
 ## Definición de terminado (Definition of Done)
 
-La Definition of Done establece las condiciones que debe cumplir una actividad o entregable para considerarse terminado.
+### DoD propuesta versión 1.0 para revisión
 
-Para este proyecto, un elemento se considerará terminado cuando:
+Se propone explicitar la comprobación de la DoD existente mediante estas ocho condiciones:
 
-- Se haya realizado la actividad correspondiente.
-- El resultado esté documentado.
-- La información esté relacionada con el objetivo del proyecto.
-- Se hayan identificado las fuentes utilizadas, cuando corresponda.
-- Se hayan revisado los datos para evitar información incorrecta.
-- El documento o material tenga una presentación clara y ordenada.
-- Otro integrante del equipo haya revisado el resultado.
-- El Product Owner haya aceptado el entregable.
+1. El entregable identifica su PBI, objetivo y criterios aplicables.
+2. La actividad está realizada y tiene un resultado que puede inspeccionarse.
+3. El resultado está documentado, ordenado y con versión identificable.
+4. Las fuentes están registradas cuando corresponda, con procedencia y fecha de consulta.
+5. Los datos críticos están contrastados o señalados explícitamente como pendientes; los datos ficticios se identifican como tales.
+6. Se dispone de la comprobación pertinente: lista documental, casos de navegación o pruebas del comportamiento funcional que corresponda al alcance acordado.
+7. Otra persona del equipo revisó el resultado y dejó su nombre, fecha y observaciones.
+8. El Product Owner registró su decisión y fecha. Solo un entregable aceptado que cumpla las demás condiciones pasa a Finalizado.
+
+La versión y su aplicación necesitan acuerdo del equipo. El criterio funcional vigente de una historia solo puede cambiar mediante una decisión trazable de alcance o CR.
+
+### Registro de evidencia a vincular por PBI
+
+Esta relación prepara la recopilación de resultados. No afirma que los archivos o las consultas ya existan ni los reemplaza por ejemplos. Cada responsable incorporaría un enlace real, versión, revisor, resultado de comprobación y decisión fechada.
+
+| PBI | Responsable de referencia | Evidencia que debe poder inspeccionarse |
+| --- | --- | --- |
+| PB-01 | Osvaldo | Matriz de al menos quince lugares, canales, fuentes y vacíos detectados |
+| PB-02 | Eyner | Instrumento aplicado, respuestas organizadas y priorización fundamentada |
+| PB-03 | Alondra | Bitácora de consultas y confirmaciones, con pendientes diferenciados |
+| PB-04 | Eyner | Catálogo de categorías y criterios de clasificación |
+| PB-05 | Osvaldo | Sitemap y flujo de navegación |
+| PB-06 | Alondra, según Sprint 2 | Plantilla de ficha y ejemplo con campos obligatorios y opcionales |
+| PB-07 | Alondra | Prototipo de móvil y escritorio y revisión de navegación |
+| PB-08 | Osvaldo | Modelo de datos y diccionario con restricciones y relaciones |
+| PB-09 | Eyner | Vista de inicio con los elementos definidos |
+| PB-10 | Equipo | Especificación y demostración del filtrado exigible |
+| PB-11 | Eyner | Casos de búsqueda, coincidencias y ausencia de resultados |
+| PB-12 | Alondra | Tarjeta con campos completos y acceso al detalle |
+| PB-13 | Osvaldo | Ficha, horarios y comprobación del indicador de atención |
+| PB-14 | Osvaldo | Coordenadas, localización, enlaces y alternativa ante falla |
+| PB-15 | Alondra | Canales oficiales y comprobación de aperturas externas |
+| PB-16 | Eyner | Servicios, actividades e iconografía uniforme |
+| PB-17 | Osvaldo | Registro/edición, reglas de validación y evidencia funcional exigible |
+| PB-18 | Alondra | Auditoría fechada y correcciones o pendientes de enlaces/contactos |
+| PB-19 | Eyner | Análisis de beneficios, límites, riesgos y factores del entorno |
+| PB-20 | Scrum Team | Expediente consolidado, evidencias y revisión de cierre |
+
+PB-06 está redactada desde la perspectiva Developer en el backlog, mientras la planificación del Sprint 2 asigna su ejecución a Alondra. Para esta propuesta se conserva la asignación del Sprint y se plantea revisión técnica de Osvaldo; cualquier aclaración de responsabilidades quedaría registrada.
+
+### Ficha de comprobación por historia
+
+El registro de cada revisión incluiría:
+
+- ID y criterio BDD o documental que se comprueba.
+- Enlace real del entregable y versión revisada.
+- Tipo de datos utilizados y procedencia.
+- Comprobación realizada, resultado y observaciones.
+- Autor y revisor distinto, con fechas.
+- Decisión del PO: aceptado, requiere ajustes o pendiente de evidencia.
+- Ajuste requerido, responsable y fecha de seguimiento.
+
+Hasta disponer de esos registros, la condición de aceptación permanece **por verificar**. La velocidad real se calcularía con puntos de historias aceptadas; no se deduce de las estimaciones ni de la existencia de un commit documental.
+
 
 Si la información no puede confirmarse, deberá indicarse como pendiente y no presentarse como un dato verificado.
 
@@ -683,6 +759,7 @@ Osvaldo coordinaría la comprobación técnica, Alondra la consistencia document
 | 29/11/2026 | Eyner López Alemán | Incorporación de la estimación de costos antes de Gestión de Riesgos, con una tarifa de USD 25 por hora, desglose por integrante y Sprint y un total estimado de USD 30.000 para diez semanas. |
 | 29/11/2026 | Eyner López Alemán | Definición del alcance demostrable y de la matriz de responsabilidades, con decisiones académicas pendientes de confirmación. |
 | 29/11/2026 | Eyner López Alemán | Incorporación del cronograma propuesto, dependencias, épicas y planificación del Sprint 5, conservando 145 puntos y la valoración de USD 30.000. |
+| 29/11/2026 | Eyner López Alemán | Ampliación del tablero con límites de trabajo, comunicación de interesados y comprobación de la DoD mediante evidencias por PBI. |
 
 
 ## Estimación de costos del proyecto
