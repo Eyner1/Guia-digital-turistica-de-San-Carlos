@@ -88,6 +88,24 @@ El proyecto no contempla en esta etapa:
 
 El alcance podrá ajustarse durante las 10 semanas cuando la investigación permita identificar nuevas necesidades o limitaciones, siempre que los cambios mantengan relación con el objetivo general del proyecto.
 
+### Alcance y demostración
+
+La propuesta mantendría su objetivo: organizar información de lugares turísticos de San Carlos, permitir su consulta por categorías y presentar ubicación, horarios, contacto, servicios y actividades. Las reservas, pagos y administración permanente de los negocios continúan fuera del alcance.
+
+Para la revisión del docente se propone acompañar el expediente de un **prototipo navegable acotado**, con un recorrido desde inicio y categorías hasta una ficha turística y su contacto o ubicación. Los datos de demostración tendrían fuentes verificadas o una identificación explícita como datos ficticios del ejercicio.
+
+La demostración propuesta mostraría:
+
+- Selección de categoría y consulta de un lugar.
+- Tarjeta y ficha con información consistente.
+- Localización mediante coordenadas, dirección y enlace externo.
+- Distinción entre información confirmada y pendiente.
+- Evidencia de los comportamientos funcionales que el docente confirme como exigibles.
+
+**Decisión de alcance pendiente:** Eyner coordinaría la revisión del nivel de implementación, con fecha objetivo propuesta del **04/12/2026**. El acuerdo debe identificar qué PBIs se demostrarán como funcionamiento y cuáles como especificaciones. PB-10, PB-11 y PB-17 conservan sus criterios vigentes hasta documentar cualquier modificación aceptada. Un esquema estático no demuestra filtrado dinámico, búsqueda en tiempo real o persistencia.
+
+El resultado sería un alcance verificable que conecte cada requisito con su evidencia y su criterio de aceptación. Una consulta enviada sin respuesta mantiene abierta esta decisión.
+
 ## Registro de interesados
 
 Se utiliza una escala de 1 a 5, donde 1 representa un nivel bajo y 5 un nivel alto.
@@ -211,6 +229,29 @@ Responsabilidades:
 - Participar en la definición de las categorías y la estructura de la guía.
 - Elaborar los documentos y materiales correspondientes al proyecto.
 - Participar en la revisión y validación de los avances.
+
+## Organización y responsabilidades
+
+Eyner, Product Owner, mantiene el objetivo, ordena prioridades y decide sobre cambios de valor y alcance dentro de las restricciones acordadas. Osvaldo, Developer, coordina las decisiones técnicas y la comprobación de calidad; la ejecución sigue la distribución de PBIs y el apoyo mutuo del equipo. Alondra, Scrum Master, facilita el proceso, el seguimiento y la resolución de impedimentos. El docente determina los criterios y condiciones de la evaluación académica.
+
+El presupuesto de horas es una estimación del ejercicio. La asignación efectiva se revisaría al planificar cada Sprint según disponibilidad, dependencias y trabajo pendiente. Los acuerdos de equipo se decidirían conjuntamente; la coordinación de Alondra no sustituye el consenso.
+
+### Matriz de responsabilidades propuesta
+
+R ejecuta, A responde por el resultado, C es consultado e I recibe información. Cada fila tiene una sola A.
+
+| Actividad | Eyner PO | Alondra SM | Osvaldo Developer | Docente |
+| --- | --- | --- | --- | --- |
+| Mantener objetivo y ordenar Product Backlog | A/R | C | C | C |
+| Estimar y organizar la ejecución técnica | C | C | A/R | I |
+| Consolidar calendario y dependencias | A | R | C | C |
+| Facilitar Review y Retrospective | C | A/R | C | I |
+| Coordinar evidencia y revisión técnica | C | C | A/R | I |
+| Registrar aceptación según la DoD del proyecto | A/R | C | C | I |
+| Mantener registro de acuerdos y bloqueos | R | A/R | R | I |
+| Revisar presupuesto e impacto de cambios | A/R | C | C | I |
+
+La responsabilidad de producir cada entregable permanece en su PBI. Cuando Eyner también sea autor, otro integrante debe realizar la revisión cruzada antes de registrar su decisión de aceptación.
 
 ## Análisis del entorno
 
@@ -508,6 +549,7 @@ Velocidad planificada promedio = Total de Story Points / Cantidad de Sprints
 | 19/11/2026 | Alondra Rodríguez Méndez | Integración de la matriz de riesgos mediante Pull Request #6. |
 | 22/11/2026 | Eyner López Alemán | Integración de las correcciones de documentación mediante Pull Request #5. |
 | 29/11/2026 | Eyner López Alemán | Incorporación de la estimación de costos antes de Gestión de Riesgos, con una tarifa de USD 25 por hora, desglose por integrante y Sprint y un total estimado de USD 30.000 para diez semanas. |
+| 29/11/2026 | Eyner López Alemán | Definición del alcance demostrable y de la matriz de responsabilidades, con decisiones académicas pendientes de confirmación. |
 
 
 ## Estimación de costos del proyecto
